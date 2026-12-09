@@ -11,6 +11,22 @@ def dB(x):
         return 20*np.log10(np.abs(x))
 
 def main():
+    # h = [ gamma = 8
+    #     -8.817614344680536e-06, -5.0946666533047136e-05, -0.0001521924372414052, -0.00026413563297555953, -0.00012846480963490947,
+    #     0.0008582284702447485,  0.0036653778686677185,  0.009453726116906536,   0.01921726387940259,     0.033350213211869484,
+    #     0.051279193229667674,   0.07128890804859833,    0.0906493741404808,     0.10611311058878936,     0.11472916160610236,
+    #     0.11472916160610236,    0.10611311058878936,    0.0906493741404808,     0.07128890804859833,     0.051279193229667674,
+    #     0.033350213211869484,   0.01921726387940259,    0.009453726116906536,   0.0036653778686677185,   0.0008582284702447485,
+    #     -0.00012846480963490947, -0.00026413563297555953, -0.0001521924372414052, -5.0946666533047136e-05, -8.817614344680536e-06,
+    # ]
+    # h = [ # gamma = 6
+    #         -1.7819786787498515e-05, -0.00012607743574499786, -0.00048456876150648753, -0.0012860031339902989, -0.002550331355358759,
+    #         -0.003801431697215918, -0.0038098497244407614, -0.0006375155145623701, 0.007883895249131578, 0.023322964183394967,
+    #         0.04573736958710595, 0.0730474609282854, 0.10104558795440854, 0.12424319326117716, 0.1374331262461035,
+    #         0.1374331262461035, 0.12424319326117716, 0.10104558795440854, 0.0730474609282854, 0.04573736958710595,
+    #         0.023322964183394967, 0.007883895249131578, -0.0006375155145623701, -0.0038098497244407614, -0.003801431697215918,
+    #         -0.002550331355358759, -0.0012860031339902989, -0.00048456876150648753, -0.00012607743574499786, -1.7819786787498515e-05
+    # ]
     h = firpm.remez(config.ntaps, config.bands)
     h = np.array(h)
     h = h / h.sum()
@@ -24,11 +40,11 @@ def main():
 
     ripple = np.max(np.abs(fir_f[f<config.f_pass] * H_f[f<config.f_pass] - 1))+1
     atten =  np.max(np.abs(fir_f[f>config.f_stop] * H_f[f>config.f_stop]))
-    print(f"passband ripple: {dB(ripple):.2f} dB")
+    print(f"passband ripple: {dB(ripple):.3f} dB")
     print(f"stopband attenuation: {dB(atten):.1f} dB")
 
     #q = quantize.quantize(h, config.quantizer_weights(f), f, config.bits)
-    q = np.round(2**30 * h)
+    q = np.round(2**config.bits * h)
     print("q = ", ", ".join(str(int(x)) for x in q))
     print(f"sum q = {q.sum()}")
     print(f"log2 sum |q| = {np.log2(np.sum(np.abs(q)))}")
@@ -38,14 +54,14 @@ def main():
 
     ripple = np.max(np.abs(fir_q[f<config.f_pass] * H_f[f<config.f_pass] - 1))+1
     atten =  np.max(np.abs(fir_q[f>config.f_stop] * H_f[f>config.f_stop]))
-    print(f"passband ripple: {dB(ripple):.2f} dB")
+    print(f"passband ripple: {dB(ripple):.3f} dB")
     print(f"stopband attenuation: {dB(atten):.1f} dB")
 
 
     ### PLOT ###
     fig, (ax, axz) = plt.subplots(1, 2, figsize=(14, 5), width_ratios=[2, 1])
     plt.sca(ax)
-    #plt.plot(f, dB(fir_f), label='FIR', color='C2', linestyle='-')
+    plt.plot(f, dB(fir_f), label='FIR', color='C2', linestyle='-')
     #plt.plot(f, dB(fir_r), label='FIR Rounded', color='C4', linestyle='-')
     #plt.plot(f, dB(fir_q), label='FIR Quantized', color='C4', linestyle='-')
     plt.plot(f, dB(H_f), label='H', color='C0', linestyle='-')
@@ -57,7 +73,7 @@ def main():
     plt.plot(f, dB(H_f*fir_q), label='H * qFIR', color='C5', linestyle='-')
     plt.plot(f, dB(H_a*fir_q), label='H alias * qFIR', color='C5', linestyle='--')
     plt.axhline(config.attenuation, label=f'{config.attenuation}dB', color='gray', linestyle='--')
-    plt.axvline(0.25, color='gray', linestyle='--')
+    plt.axvline(config.f_stop, color='gray', linestyle='--')
     plt.axvspan(0,                config.f_pass,    color='gray', alpha=0.1, linewidth=0)
     plt.axvspan(config.f_trans_l, config.f_trans_r, color='gray', alpha=0.1, linewidth=0)
     plt.axvspan(config.f_stop,    0.5,              color='gray', alpha=0.1, linewidth=0)

@@ -1,0 +1,75 @@
+DSPSIM 1
+MACRO M=512
+MACRO S=14
+MACRO B=64
+BLOCK 3 inport 460 440 inport1 E
+P index=1
+BLOCK 8 decimator 1620 440 decimator1 E
+P ratio=1
+BLOCK 9 comb 1800 440 comb1 E
+P value=M
+BLOCK 10 comb 1960 440 comb2 E
+P value=M
+BLOCK 11 comb 2280 440 comb3 E
+P value=M
+BLOCK 12 comb 2120 440 comb4 E
+P value=M
+BLOCK 13 comb 2620 440 comb5 E
+P value=M
+BLOCK 14 comb 2460 440 comb6 E
+P value=M
+BLOCK 15 outport 2940 440 outport1 E
+P index=1
+BLOCK 17 sum 660 440 sum1 E
+P inputs=2
+BLOCK 18 delay 660 520 delay1 W
+P delay=64
+BLOCK 19 sum 820 440 sum2 E
+P inputs=2
+BLOCK 20 delay 820 520 delay2 W
+P delay=64
+BLOCK 21 sum 980 440 sum3 E
+P inputs=2
+BLOCK 22 delay 980 520 delay3 W
+P delay=64
+BLOCK 23 delay 1140 520 delay4 W
+P delay=64
+BLOCK 24 sum 1140 440 sum4 E
+P inputs=2
+BLOCK 25 sum 1300 440 sum5 E
+P inputs=2
+BLOCK 26 delay 1300 520 delay5 W
+P delay=64
+BLOCK 27 delay 1460 520 delay6 W
+P delay=64
+BLOCK 28 sum 1460 440 sum6 E
+P inputs=2
+BLOCK 29 rshift 2780 440 rshift1 E
+P value=S
+WIRE 8 9 w=B
+WIRE 9 10 w=B
+WIRE 12 11 w=B
+WIRE 10 12 w=B
+WIRE 14 13 w=B
+WIRE 11 14 w=B
+WIRE 17 18 w=B
+WIRE 18 17 w=B
+WIRE 19 20 w=B
+WIRE 20 19 w=B
+WIRE 17 19
+WIRE 21 22 w=B
+WIRE 22 21 w=B
+WIRE 24 23 w=B
+WIRE 23 24 w=B
+WIRE 21 24
+WIRE 25 26 w=B
+WIRE 26 25 w=B
+WIRE 28 27 w=B
+WIRE 27 28 w=B
+WIRE 25 28
+WIRE 3 17 w=28
+WIRE 19 21 w=B
+WIRE 24 25 w=B
+WIRE 29 15 w=32
+WIRE 13 29 w=B
+WIRE 28 8 w=B

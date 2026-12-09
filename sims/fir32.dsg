@@ -1,0 +1,118 @@
+DSPSIM 1
+BLOCK 2 inport 340 720 inport1 E
+P index=1
+BLOCK 3 outport 2160 740 outport1 E
+P index=1
+BLOCK 12 delay 1080 800 delay3 E
+P delay=1
+BLOCK 13 delay 1280 800 delay4 E
+P delay=1
+BLOCK 14 delay 1080 900 delay5 W
+P delay=1
+BLOCK 15 delay 1280 900 delay6 W
+P delay=1
+BLOCK 16 delay 1460 900 delay7 W
+P delay=1
+BLOCK 17 sum 980 1000 sum3 S
+P inputs=2
+BLOCK 18 sum 1180 1000 sum4 S
+P inputs=2
+BLOCK 19 sum 1380 1000 sum5 S
+P inputs=2
+BLOCK 20 gain 980 1120 gain4 S
+P value=3
+BLOCK 21 sum 1580 1220 sum6 E
+P inputs=2
+BLOCK 23 gain 1180 1120 gain5 S
+P value=7
+BLOCK 24 gain 1380 1120 gain6 S
+P value=11
+BLOCK 25 sum 1840 740 sum7 E
+P inputs=2
+BLOCK 26 delay 980 520 delay1 N
+P delay=1
+BLOCK 27 delay 980 360 delay2 N
+P delay=1
+BLOCK 28 delay 1140 520 delay8 S
+P delay=1
+BLOCK 29 delay 1140 360 delay9 S
+P delay=1
+BLOCK 30 delay 1060 180 delay10 E
+P delay=1
+BLOCK 31 sum 1260 600 sum1 E
+P inputs=2
+BLOCK 32 sum 1260 440 sum2 E
+P inputs=2
+BLOCK 33 sum 1260 280 sum8 E
+P inputs=2
+BLOCK 34 gain 1060 600 gain1 E
+P value=-1
+BLOCK 35 sum 1600 440 sum9 E
+P inputs=2
+BLOCK 36 gain 1420 440 gain2 E
+P value=1
+BLOCK 37 gain 1420 280 gain3 E
+P value=1
+BLOCK 38 sum 820 600 sum10 E
+P inputs=2
+BLOCK 39 sum 820 800 sum11 E
+P inputs=2
+BLOCK 40 gain 720 660 gain7 N
+P value=-1
+BLOCK 45 gain 1060 440 gain8 E
+P value=-1
+BLOCK 46 gain 1060 280 gain9 E
+P value=-1
+BLOCK 47 gain 1420 600 gain10 E
+P value=1
+BLOCK 48 rshift 2000 740 rshift1 E
+P value=1
+BLOCK 49 sub 500 720 deinterleave2_1 E
+P src=blocks/deinterleave2.dsg
+WIRE 12 13
+WIRE 13 16
+WIRE 16 15
+WIRE 15 14
+WIRE 12 18
+WIRE 15 18
+WIRE 13 19
+WIRE 16 19
+WIRE 17 20
+WIRE 18 23
+WIRE 19 24
+WIRE 24 21
+WIRE 23 21
+WIRE 20 21
+WIRE 26 27
+WIRE 27 30
+WIRE 30 29
+WIRE 29 28
+WIRE 28 31
+WIRE 32 36
+WIRE 33 37
+WIRE 37 35
+WIRE 36 35
+WIRE 39 12
+WIRE 39 17
+WIRE 14 17
+WIRE 38 26
+WIRE 38 34
+WIRE 34 31
+WIRE 29 32
+WIRE 26 45
+WIRE 27 46
+WIRE 30 33
+WIRE 45 32
+WIRE 46 33
+WIRE 31 47
+WIRE 47 35
+WIRE 35 25
+WIRE 21 25
+WIRE 25 48
+WIRE 48 3
+WIRE 2 49
+WIRE 49 39 1 0
+WIRE 49 39
+WIRE 49 40 1 0
+WIRE 49 38
+WIRE 40 38

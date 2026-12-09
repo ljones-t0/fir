@@ -1,0 +1,36 @@
+DSPSIM 1
+FS 10000
+BLOCK 1 impulse 300 400 impulse1 E
+BLOCK 2 delay 700 460 delay1 S
+P delay=1
+BLOCK 12 dataout 1260 600 dataout2 E
+P file=fir64.csv
+BLOCK 13 gain 480 400 gain1 E
+P value=8388607
+BLOCK 14 sub 1080 580 interleave4_1 E
+P src=blocks/interleave4.dsg
+BLOCK 15 delay 700 600 delay2 S
+P delay=1
+BLOCK 16 delay 700 760 delay3 S
+P delay=1
+BLOCK 21 sub 860 400 fir128_1 E
+P src=fir128.dsg
+BLOCK 22 sub 860 520 sub1 E
+P src=fir128.dsg
+BLOCK 23 sub 860 680 sub2 E
+P src=fir128.dsg
+BLOCK 24 sub 860 840 sub3 E
+P src=fir128.dsg
+WIRE 13 2
+WIRE 1 13
+WIRE 14 12
+WIRE 2 15
+WIRE 15 16
+WIRE 13 21
+WIRE 21 14
+WIRE 16 24
+WIRE 22 14 0 1
+WIRE 2 22
+WIRE 15 23
+WIRE 23 14 0 2
+WIRE 24 14 0 3

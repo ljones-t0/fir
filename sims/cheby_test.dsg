@@ -1,0 +1,396 @@
+DSPSIM 1
+MACRO M=32
+MACRO B=72
+MACRO R=1
+MACRO L=1
+MACRO b7=7
+MACRO b5=9
+MACRO b3=11
+MACRO b1=13
+BLOCK 3 comb 4640 1500 comb1 E
+P value=M
+BLOCK 5 sum -1060 1500 sum1 E
+P inputs=2
+BLOCK 6 delay -1060 1420 delay1 W
+P delay=L
+BLOCK 8 sum -560 1500 sum2 E
+P inputs=2
+BLOCK 9 delay -560 1420 delay2 W
+P delay=L
+BLOCK 11 sum -40 1500 sum3 E
+P inputs=2
+BLOCK 12 delay -40 1420 delay3 W
+P delay=L
+BLOCK 13 decimator 120 1500 decimator1 E
+P ratio=R
+BLOCK 14 decimator -360 1100 decimator2 E
+P ratio=R
+BLOCK 15 decimator -880 780 decimator3 E
+P ratio=R
+BLOCK 16 decimator -1400 500 decimator4 E
+P ratio=R
+BLOCK 18 comb 440 1500 comb2 E
+P value=M
+BLOCK 21 comb 940 1500 comb3 E
+P value=M
+BLOCK 30 comb 1740 1500 comb5 E
+P value=M
+BLOCK 32 sum 4300 1500 sum8 E
+P inputs=2
+BLOCK 33 comb 4140 1500 comb6 E
+P value=M
+BLOCK 37 comb 3500 1500 comb7 E
+P value=M
+BLOCK 48 comb 2540 1500 comb8 E
+P value=M
+BLOCK 60 sum 620 1500 sum5 E
+P inputs=2
+BLOCK 62 sum 1100 1500 sum7 E
+P inputs=2
+BLOCK 64 sum 2860 1500 sum9 E
+P inputs=2
+BLOCK 68 sum 3660 1500 sum10 E
+P inputs=2
+BLOCK 78 gain 2780 1420 gain6 S
+P value=-1
+BLOCK 93 lshift 1020 1180 lshift1 S
+P value=b5
+BLOCK 103 multiplier 5240 1500 multiplier1 E
+BLOCK 104 multiplier 5240 1300 multiplier2 E
+BLOCK 105 rshift 5360 1420 rshift2 N
+P value=17
+BLOCK 106 rshift 4820 1500 rshift3 E
+P value=35
+BLOCK 107 constant 5240 1400 constant2 W
+P value=34490169
+BLOCK 108 rshift 4940 1420 rshift4 N
+P value=17
+BLOCK 109 sum 5460 1340 sum4 E
+P inputs=2
+BLOCK 110 rshift 5620 1340 rshift5 E
+P value=15
+BLOCK 114 sum 5080 1500 sum6 E
+P inputs=2
+BLOCK 115 lshift 5080 1340 lshift4 E
+P value=17
+BLOCK 116 gain 5080 1420 gain4 W
+P value=-1
+BLOCK 126 sum -1580 1500 sum12 E
+P inputs=2
+BLOCK 127 delay -1580 1420 delay4 W
+P delay=L
+BLOCK 128 sum -1380 1500 sum13 E
+P inputs=2
+BLOCK 129 delay -1220 1500 delay5 E
+P delay=L
+BLOCK 130 sum -880 1500 sum14 E
+P inputs=2
+BLOCK 131 delay -720 1500 delay6 E
+P delay=L
+BLOCK 132 sum -360 1500 sum15 E
+P inputs=2
+BLOCK 133 delay -200 1500 delay7 E
+P delay=L
+BLOCK 134 lshift 280 1500 lshift5 E
+P value=b7
+BLOCK 135 sum 1580 1500 sum16 E
+P inputs=2
+BLOCK 136 lshift 540 1180 lshift6 S
+P value=b5
+BLOCK 137 lshift 1340 900 lshift7 S
+P value=b3
+BLOCK 138 sum 2700 1500 sum17 E
+P inputs=2
+BLOCK 140 sum 780 1500 sum18 E
+P inputs=2
+BLOCK 141 gain 700 1420 gain1 S
+P value=-1
+BLOCK 142 lshift 700 1180 lshift9 S
+P value=b5
+BLOCK 143 lshift 540 1300 lshift10 S
+P value=3
+BLOCK 144 sum 1260 1500 sum19 E
+P inputs=2
+BLOCK 145 lshift 1180 1300 lshift11 S
+P value=3
+BLOCK 146 gain 1180 1420 gain2 S
+P value=-1
+BLOCK 147 lshift 1180 1180 lshift12 S
+P value=b5
+BLOCK 148 gain 1500 1420 gain8 S
+P value=-1
+BLOCK 149 lshift 1340 1020 lshift13 S
+P value=4
+BLOCK 150 lshift 1500 900 lshift14 S
+P value=b3
+BLOCK 151 lshift 1500 1020 lshift15 S
+P value=1
+BLOCK 152 sum 1420 1500 sum20 E
+P inputs=2
+BLOCK 153 sum 1900 1500 sum21 E
+P inputs=2
+BLOCK 154 sum 2060 1500 sum22 E
+P inputs=2
+BLOCK 155 sum 2220 1500 sum23 E
+P inputs=2
+BLOCK 156 sum 2380 1500 sum24 E
+P inputs=2
+BLOCK 157 lshift 1820 580 lshift2b S
+P value=b1
+BLOCK 158 lshift 1980 580 lshift3 S
+P value=b1
+BLOCK 159 gain 1980 1420 gain5 S
+P value=-1
+BLOCK 160 lshift 1820 700 lshift16 S
+P value=3
+BLOCK 161 lshift 2140 900 lshift17 S
+P value=b3
+BLOCK 162 lshift 2140 1020 lshift18 S
+P value=5
+BLOCK 163 lshift 2300 900 lshift19 S
+P value=b3
+BLOCK 164 lshift 2300 1020 lshift20 S
+P value=2
+BLOCK 165 gain 2140 1420 gain7 S
+P value=-1
+BLOCK 166 sum 3020 1500 sum11 E
+P inputs=2
+BLOCK 167 gain 2940 1420 gain9 S
+P value=-1
+BLOCK 168 sum 3180 1500 sum25 E
+P inputs=2
+BLOCK 169 gain 3100 1420 gain10 S
+P value=-1
+BLOCK 170 sum 3340 1500 sum26 E
+P inputs=2
+BLOCK 171 gain 3260 1420 gain11 S
+P value=-1
+BLOCK 172 lshift 2620 900 lshift8 S
+P value=b3
+BLOCK 173 lshift 2620 1020 lshift21 S
+P value=4
+BLOCK 174 lshift 2780 900 lshift22 S
+P value=b3
+BLOCK 175 lshift 2780 1020 lshift23 S
+P value=1
+BLOCK 176 lshift 2940 580 lshift24 S
+P value=b1
+BLOCK 177 lshift 3100 580 lshift25 S
+P value=b1
+BLOCK 178 lshift 3260 580 lshift26 S
+P value=b1
+BLOCK 180 lshift 2940 700 lshift27 S
+P value=4
+BLOCK 181 lshift 3100 700 lshift28 S
+P value=2
+BLOCK 182 sum 3820 1500 sum27 E
+P inputs=2
+BLOCK 183 sum 3980 1500 sum28 E
+P inputs=2
+BLOCK 184 sum 4480 1500 sum29 E
+P inputs=2
+BLOCK 185 lshift 3580 580 lshift29 S
+P value=b1
+BLOCK 186 lshift 3740 580 lshift30 S
+P value=b1
+BLOCK 187 lshift 3900 580 lshift31 S
+P value=b1
+BLOCK 188 lshift 3580 700 lshift32 S
+P value=4
+BLOCK 189 lshift 3740 700 lshift33 S
+P value=2
+BLOCK 190 lshift 4400 580 lshift34 S
+P value=b1
+BLOCK 191 lshift 4220 580 lshift35 S
+P value=b1
+BLOCK 192 gain 4400 1420 gain3 S
+P value=-1
+BLOCK 193 lshift 4400 700 lshift36 S
+P value=3
+BLOCK 197 dataout 5800 1340 dataout1 E
+P file=cheby_test.csv
+BLOCK 198 dataout 4840 1620 dataout2 E
+P file=cheby_test_raw.csv
+BLOCK 201 multiplier 5240 1100 multiplier3 E
+BLOCK 202 multiplier 5240 900 multiplier4 E
+BLOCK 203 rshift 5360 1020 rshift1 N
+P value=17
+BLOCK 204 rshift 4820 1100 rshift6 E
+P value=26
+BLOCK 205 constant 5240 1000 constant1 W
+P value=67363
+BLOCK 206 rshift 4940 1020 rshift7 N
+P value=17
+BLOCK 207 sum 5460 940 sum30 E
+P inputs=2
+BLOCK 208 rshift 5780 940 rshift8 E
+P value=11
+BLOCK 209 sum 5080 1100 sum31 E
+P inputs=2
+BLOCK 210 lshift 5080 940 lshift2 E
+P value=17
+BLOCK 211 gain 5080 1020 gain13 W
+P value=-1
+BLOCK 212 dataout 5940 940 dataout3 E
+P file=cheby_test_18.csv
+BLOCK 213 constant 5460 1120 constant3 E
+P value=0
+BLOCK 215 sum 5620 940 sum32 E
+P inputs=2
+BLOCK 216 lshift 5540 1040 lshift37 S
+P value=10
+BLOCK 217 sine -1780 1500 sine1 E
+P amplitude=134217727
+P period=12
+P phase=
+WIRE 6 5 w=B
+WIRE 5 6 w=B
+WIRE 9 8 w=B
+WIRE 8 9 w=B
+WIRE 12 11 w=B
+WIRE 11 12 w=B
+WIRE 11 13 w=B
+WIRE 78 64 w=B
+WIRE 107 103 w=27
+WIRE 108 104 w=18
+WIRE 107 104 w=27
+WIRE 106 108
+WIRE 105 109 w=48
+WIRE 103 105 w=48
+WIRE 104 109 w=48
+WIRE 109 110 w=48
+WIRE 3 106 w=B
+WIRE 108 115
+WIRE 114 103 w=18
+WIRE 115 116
+WIRE 116 114
+WIRE 106 114
+WIRE 14 93 w=B
+WIRE 126 127 w=B
+WIRE 127 126 w=B
+WIRE 128 129 w=B
+WIRE 129 128 w=B
+WIRE 129 5 w=B
+WIRE 130 131 w=B
+WIRE 131 130 w=B
+WIRE 131 8 w=B
+WIRE 5 130 w=B
+WIRE 132 133 w=B
+WIRE 133 132 w=B
+WIRE 133 11 w=B
+WIRE 8 132 w=B
+WIRE 13 134 w=B
+WIRE 134 18 w=B
+WIRE 126 128 w=B
+WIRE 14 136 w=B
+WIRE 15 137 w=B
+WIRE 135 30 w=B
+WIRE 142 141 w=B
+WIRE 141 140 w=B
+WIRE 60 140 w=B
+WIRE 140 21 w=B
+WIRE 14 142 w=B
+WIRE 136 143 w=B
+WIRE 143 60 w=B
+WIRE 8 14 w=B
+WIRE 18 60 w=B
+WIRE 145 146 w=B
+WIRE 14 147 w=B
+WIRE 147 145 w=B
+WIRE 93 62 w=B
+WIRE 21 62 w=B
+WIRE 146 144 w=B
+WIRE 62 144 w=B
+WIRE 15 150 w=B
+WIRE 137 149 w=B
+WIRE 149 152 w=B
+WIRE 144 152 w=B
+WIRE 150 151 w=B
+WIRE 151 148 w=B
+WIRE 148 135 w=B
+WIRE 152 135 w=B
+WIRE 5 15 w=B
+WIRE 16 157 w=B
+WIRE 16 158 w=B
+WIRE 157 160 w=B
+WIRE 158 159 w=B
+WIRE 160 153 w=B
+WIRE 159 154 w=B
+WIRE 30 153 w=B
+WIRE 153 154 w=B
+WIRE 126 16 w=B
+WIRE 161 162 w=B
+WIRE 163 164 w=B
+WIRE 15 161 w=B
+WIRE 15 163 w=B
+WIRE 164 156 w=B
+WIRE 155 156 w=B
+WIRE 162 165 w=B
+WIRE 165 155 w=B
+WIRE 154 155 w=B
+WIRE 156 48 w=B
+WIRE 167 166 w=B
+WIRE 169 168 w=B
+WIRE 171 170 w=B
+WIRE 168 170 w=B
+WIRE 166 168 w=B
+WIRE 64 166 w=B
+WIRE 138 64 w=B
+WIRE 172 173 w=B
+WIRE 174 175 w=B
+WIRE 15 172 w=B
+WIRE 15 174 w=B
+WIRE 173 138 w=B
+WIRE 175 78 w=B
+WIRE 48 138 w=B
+WIRE 170 37 w=B
+WIRE 176 180 w=B
+WIRE 177 181 w=B
+WIRE 16 176 w=B
+WIRE 16 177 w=B
+WIRE 16 178 w=B
+WIRE 180 167 w=B
+WIRE 181 169 w=B
+WIRE 178 171 w=B
+WIRE 183 33 w=B
+WIRE 184 3 w=B
+WIRE 185 188 w=B
+WIRE 186 189 w=B
+WIRE 188 68 w=B
+WIRE 189 182 w=B
+WIRE 187 183 w=B
+WIRE 37 68 w=B
+WIRE 68 182 w=B
+WIRE 182 183 w=B
+WIRE 16 185 w=B
+WIRE 16 186 w=B
+WIRE 16 187 w=B
+WIRE 190 193 w=B
+WIRE 193 192 w=B
+WIRE 191 32 w=B
+WIRE 192 184 w=B
+WIRE 33 32 w=B
+WIRE 32 184 w=B
+WIRE 16 191 w=B
+WIRE 16 190 w=B
+WIRE 110 197 w=28
+WIRE 3 198 w=B
+WIRE 205 201 w=18
+WIRE 206 202 w=27
+WIRE 205 202 w=18
+WIRE 204 206
+WIRE 203 207 w=48
+WIRE 201 203 w=48
+WIRE 202 207 w=48
+WIRE 206 210
+WIRE 209 201 w=27
+WIRE 210 211
+WIRE 211 209
+WIRE 204 209
+WIRE 208 212 w=32
+WIRE 3 204 w=B
+WIRE 207 215
+WIRE 213 216
+WIRE 216 215
+WIRE 215 208 w=48
+WIRE 217 126 w=28

@@ -1,0 +1,30 @@
+DSPSIM 1
+BLOCK 1 inport 480 620 inport1 E
+P index=1
+BLOCK 2 outport 2120 620 outport1 E
+P index=1
+BLOCK 3 integrator 660 620 integrator1 E
+BLOCK 4 integrator 820 620 integrator2 E
+BLOCK 5 integrator 980 620 integrator3 E
+BLOCK 6 decimator 1300 620 decimator1 E
+P ratio=64
+BLOCK 7 comb 1460 620 comb1 E
+P value=1
+BLOCK 8 comb 1620 620 comb2 E
+P value=1
+BLOCK 9 comb 1780 620 comb3 E
+P value=1
+BLOCK 10 rshift 1940 620 rshift1 E
+P value=14
+BLOCK 11 rshift 1140 620 rshift2 E
+P value=0
+WIRE 1 3 w=24
+WIRE 3 4 w=42
+WIRE 4 5 w=42
+WIRE 5 11 w=42
+WIRE 11 6 w=42
+WIRE 6 7 w=42
+WIRE 7 8 w=42
+WIRE 8 9 w=42
+WIRE 9 10 w=42
+WIRE 10 2 w=28

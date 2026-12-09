@@ -1,0 +1,28 @@
+DSPSIM 1
+FS 2440000
+BLOCK 18 dataout 1000 1040 dataout3 E
+P file=cic1.csv
+BLOCK 19 sub 760 920 cic1_1 E
+P src=cic1.dsg
+BLOCK 28 sub 1000 920 cheby7_1 E
+P src=cheby7.dsg
+BLOCK 29 dataout 1380 920 dataout1 E
+P file=out.csv
+BLOCK 30 sub 1200 920 fir64_1 E
+P src=fir64.dsg
+BLOCK 35 dataout 1200 1040 dataout2 E
+P file=cheby7.csv
+BLOCK 36 dataout 760 1040 dataout4 E
+P file=in.csv
+BLOCK 42 gain 560 920 gain1 E
+P value=8388607
+BLOCK 44 constant 400 920 constant1 E
+P value=1
+WIRE 19 18 w=28
+WIRE 19 28 w=28
+WIRE 28 30 w=27
+WIRE 30 29 w=32
+WIRE 28 35 w=28
+WIRE 42 19 w=24
+WIRE 42 36 w=24
+WIRE 44 42

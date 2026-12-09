@@ -1,0 +1,11 @@
+DSPSIM 1
+BLOCK 1 sub 900 720 cheby7_1 E
+P src=/home/luca/fir/sims/cheby7.dsg
+BLOCK 2 dataout 1140 720 dataout1 E
+P file=out.csv
+BLOCK 3 impulse 520 720 impulse1 E
+BLOCK 4 gain 700 720 gain1 E
+P value=124217727
+WIRE 1 2 w=32
+WIRE 3 4
+WIRE 4 1 w=28
