@@ -2,18 +2,20 @@ import numpy as np
 import pre_filters
 
 attenuation = -144 # 24 bits in dB
-ntaps = 128         # length of FIR taps h
+ntaps = 128        # length of FIR taps h
+decimation = 4     # nulls at f = 1/M, 2/M, 3/M
 
 # normalized frequency [0, 0.5] keep a gap between edges
-f_pass = 0.0625
+f_pass = 0.5/decimation*0.50
 f_trans_l = 0*0.22
 f_trans_r = 0*0.245
-f_stop = 0.125
+f_stop = 0.5/decimation
+
 
 def H(f):
     '''The selected pre-filter transfer function'''
     # return pre_filters.cic(f, M=2)**6
-    return pre_filters.chebyshev_cic(f, M=2, N=7, gamma=6)
+    return pre_filters.chebyshev_cic(f, M=2, N=7, gamma=8)
 
 def passband_mag(f):
     return 1/H(f)
@@ -25,7 +27,7 @@ def stopband_mag(f):
     return 0
 
 def passband_weight(f):
-    return 800
+    return 1000
 
 def transitionband_weight(f):
     return H(1-f)/10**(attenuation/20)
@@ -39,12 +41,7 @@ bands = (
     [f_stop,    0.5,       stopband_mag,       stopband_weight]
 )
 
-bits = 26
+bits = 28
 
 def quantizer_weights(f):
-    return np.where(f <= f_stop, 1,
-           np.where(f <= 0.27, 1e10,
-           np.where(f <= 0.30, 4e10,
-           np.where(f <= 0.35, 2e10,
-           np.where(f <= 0.42, 7e9,
-                               1e9)))))
+    return np.where(f <= f_stop, 1, 1e10)

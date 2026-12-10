@@ -26,3 +26,4 @@ def chebyshev_cic(f, M, N, gamma):
 
 def none(f):
     return 1
+
