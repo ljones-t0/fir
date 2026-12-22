@@ -1,0 +1,50 @@
+DSPSIM 1
+MACRO B=52
+MACRO R=16
+MACRO M=1
+BLOCK 1 integrator 320 540 integrator1 E
+BLOCK 2 comb 1600 540 comb1 E
+P value=M
+BLOCK 3 decimator 1440 540 decimator1 E
+P ratio=R
+BLOCK 4 inport 160 540 inport1 E
+P index=1
+BLOCK 5 outport 2920 540 outport1 E
+P index=1
+BLOCK 6 integrator 480 540 integrator2 E
+BLOCK 7 integrator 640 540 integrator3 E
+BLOCK 8 integrator 800 540 integrator4 E
+BLOCK 9 integrator 960 540 integrator5 E
+BLOCK 10 integrator 1120 540 integrator6 E
+BLOCK 11 integrator 1280 540 integrator7 E
+BLOCK 12 comb 1760 540 comb2 E
+P value=M
+BLOCK 13 comb 1920 540 comb3 E
+P value=M
+BLOCK 14 comb 2080 540 comb4 E
+P value=M
+BLOCK 15 comb 2260 540 comb5 E
+P value=M
+BLOCK 16 comb 2420 540 comb6 E
+P value=M
+BLOCK 17 comb 2580 540 comb7 E
+P value=M
+BLOCK 18 rshift 2740 540 rshift1 E
+P value=25
+WIRE 4 1 w=24
+WIRE 1 6 w=B
+WIRE 7 8 w=B
+WIRE 6 7 w=B
+WIRE 9 10 w=B
+WIRE 10 11 w=B
+WIRE 8 9 w=B
+WIRE 11 3 w=B
+WIRE 3 2 w=B
+WIRE 2 12 w=B
+WIRE 13 14 w=B
+WIRE 12 13 w=B
+WIRE 15 16 w=B
+WIRE 16 17 w=B
+WIRE 14 15 w=B
+WIRE 17 18 w=B
+WIRE 18 5 w=27

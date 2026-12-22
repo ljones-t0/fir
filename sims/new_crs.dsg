@@ -1,0 +1,597 @@
+DSPSIM 1
+BLOCK 2 gain 360 580 gain1 E
+P value=8388607
+BLOCK 3 dataout 2660 540 dataout1 E
+P file=out.csv
+BLOCK 4 sub 1160 580 fir128_1 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 5 sub 740 580 cic3_1 E
+P src=cic3.dsg
+BLOCK 8 sub 1160 500 sub2 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 9 sub 1160 420 sub3 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 10 sub 1160 340 sub4 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 11 delay 1000 500 delay2 E
+P delay=1
+BLOCK 12 delay 1000 420 delay3 E
+P delay=2
+BLOCK 13 delay 1000 340 delay4 E
+P delay=3
+BLOCK 23 sub 1360 440 interleave4_1 E
+P src=blocks/interleave4.dsg
+BLOCK 28 dataout 1480 1100 dataout2 E
+P file=cic3.csv
+BLOCK 29 sub 1160 260 sub1 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 30 sub 740 260 sub5 E
+P src=cic3.dsg
+BLOCK 31 sub 1160 180 sub6 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 32 sub 1160 100 sub7 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 33 sub 1160 20 sub8 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 34 delay 1000 180 delay1 E
+P delay=1
+BLOCK 35 delay 1000 100 delay5 E
+P delay=2
+BLOCK 36 delay 1000 20 delay6 E
+P delay=3
+BLOCK 37 sub 1360 120 sub9 E
+P src=blocks/interleave4.dsg
+BLOCK 38 sub 1160 -60 sub10 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 39 sub 740 -60 sub11 E
+P src=cic3.dsg
+BLOCK 40 sub 1160 -140 sub12 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 41 sub 1160 -220 sub13 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 42 sub 1160 -300 sub14 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 43 delay 1000 -140 delay7 E
+P delay=1
+BLOCK 44 delay 1000 -220 delay8 E
+P delay=2
+BLOCK 45 delay 1000 -300 delay9 E
+P delay=3
+BLOCK 46 sub 1360 -200 sub15 E
+P src=blocks/interleave4.dsg
+BLOCK 47 sub 1160 -380 sub16 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 48 sub 740 -380 sub17 E
+P src=cic3.dsg
+BLOCK 49 sub 1160 -460 sub18 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 50 sub 1160 -540 sub19 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 51 sub 1160 -620 sub20 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 52 delay 1000 -460 delay10 E
+P delay=1
+BLOCK 53 delay 1000 -540 delay11 E
+P delay=2
+BLOCK 54 delay 1000 -620 delay12 E
+P delay=3
+BLOCK 55 sub 1360 -520 sub21 E
+P src=blocks/interleave4.dsg
+BLOCK 56 sub 1160 -700 sub22 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 57 sub 740 -700 sub23 E
+P src=cic3.dsg
+BLOCK 58 sub 1160 -780 sub24 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 59 sub 1160 -860 sub25 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 60 sub 1160 -940 sub26 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 61 delay 1000 -780 delay13 E
+P delay=1
+BLOCK 62 delay 1000 -860 delay14 E
+P delay=2
+BLOCK 63 delay 1000 -940 delay15 E
+P delay=3
+BLOCK 64 sub 1360 -840 sub27 E
+P src=blocks/interleave4.dsg
+BLOCK 65 sub 1160 -1020 sub28 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 66 sub 740 -1020 sub29 E
+P src=cic3.dsg
+BLOCK 67 sub 1160 -1100 sub30 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 68 sub 1160 -1180 sub31 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 69 sub 1160 -1260 sub32 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 70 delay 1000 -1100 delay16 E
+P delay=1
+BLOCK 71 delay 1000 -1180 delay17 E
+P delay=2
+BLOCK 72 delay 1000 -1260 delay18 E
+P delay=3
+BLOCK 73 sub 1360 -1160 sub33 E
+P src=blocks/interleave4.dsg
+BLOCK 74 sub 1160 -1340 sub34 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 75 sub 740 -1340 sub35 E
+P src=cic3.dsg
+BLOCK 76 sub 1160 -1420 sub36 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 77 sub 1160 -1500 sub37 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 78 sub 1160 -1580 sub38 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 79 delay 1000 -1420 delay19 E
+P delay=1
+BLOCK 80 delay 1000 -1500 delay20 E
+P delay=2
+BLOCK 81 delay 1000 -1580 delay21 E
+P delay=3
+BLOCK 82 sub 1360 -1480 sub39 E
+P src=blocks/interleave4.dsg
+BLOCK 83 sub 1160 -1660 sub40 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 84 sub 740 -1660 sub41 E
+P src=cic3.dsg
+BLOCK 85 sub 1160 -1740 sub42 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 86 sub 1160 -1820 sub43 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 87 sub 1160 -1900 sub44 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 88 delay 1000 -1740 delay22 E
+P delay=1
+BLOCK 89 delay 1000 -1820 delay23 E
+P delay=2
+BLOCK 90 delay 1000 -1900 delay24 E
+P delay=3
+BLOCK 91 sub 1360 -1800 sub45 E
+P src=blocks/interleave4.dsg
+BLOCK 92 delay 580 260 delay25 E
+P delay=1
+BLOCK 93 delay 580 -60 delay26 E
+P delay=2
+BLOCK 94 delay 580 -380 delay27 E
+P delay=3
+BLOCK 95 delay 580 -700 delay28 E
+P delay=4
+BLOCK 96 delay 580 -1020 delay29 E
+P delay=5
+BLOCK 97 delay 580 -1340 delay30 E
+P delay=6
+BLOCK 98 delay 580 -1660 delay31 E
+P delay=7
+BLOCK 107 sub 1160 -1980 sub50 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 108 sub 740 -1980 sub51 E
+P src=cic3.dsg
+BLOCK 109 sub 1160 -2060 sub52 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 110 sub 1160 -2140 sub53 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 111 sub 1160 -2220 sub54 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 112 delay 1000 -2060 delay32 E
+P delay=1
+BLOCK 113 delay 1000 -2140 delay33 E
+P delay=2
+BLOCK 114 delay 1000 -2220 delay34 E
+P delay=3
+BLOCK 115 sub 1360 -2120 sub55 E
+P src=blocks/interleave4.dsg
+BLOCK 116 sub 1160 -2300 sub56 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 117 sub 740 -2300 sub57 E
+P src=cic3.dsg
+BLOCK 118 sub 1160 -2380 sub58 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 119 sub 1160 -2460 sub59 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 120 sub 1160 -2540 sub60 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 121 delay 1000 -2380 delay35 E
+P delay=1
+BLOCK 122 delay 1000 -2460 delay36 E
+P delay=2
+BLOCK 123 delay 1000 -2540 delay37 E
+P delay=3
+BLOCK 124 sub 1360 -2440 sub61 E
+P src=blocks/interleave4.dsg
+BLOCK 125 sub 1160 -2620 sub62 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 126 sub 740 -2620 sub63 E
+P src=cic3.dsg
+BLOCK 127 sub 1160 -2700 sub64 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 128 sub 1160 -2780 sub65 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 129 sub 1160 -2860 sub66 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 130 delay 1000 -2700 delay38 E
+P delay=1
+BLOCK 131 delay 1000 -2780 delay39 E
+P delay=2
+BLOCK 132 delay 1000 -2860 delay40 E
+P delay=3
+BLOCK 133 sub 1360 -2760 sub67 E
+P src=blocks/interleave4.dsg
+BLOCK 134 sub 1160 -2940 sub68 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 135 sub 740 -2940 sub69 E
+P src=cic3.dsg
+BLOCK 136 sub 1160 -3020 sub70 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 137 sub 1160 -3100 sub71 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 138 sub 1160 -3180 sub72 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 139 delay 1000 -3020 delay41 E
+P delay=1
+BLOCK 140 delay 1000 -3100 delay42 E
+P delay=2
+BLOCK 141 delay 1000 -3180 delay43 E
+P delay=3
+BLOCK 142 sub 1360 -3080 sub73 E
+P src=blocks/interleave4.dsg
+BLOCK 143 sub 1160 -3260 sub74 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 144 sub 740 -3260 sub75 E
+P src=cic3.dsg
+BLOCK 145 sub 1160 -3340 sub76 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 146 sub 1160 -3420 sub77 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 147 sub 1160 -3500 sub78 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 148 delay 1000 -3340 delay44 E
+P delay=1
+BLOCK 149 delay 1000 -3420 delay45 E
+P delay=2
+BLOCK 150 delay 1000 -3500 delay46 E
+P delay=3
+BLOCK 151 sub 1360 -3400 sub79 E
+P src=blocks/interleave4.dsg
+BLOCK 152 sub 1160 -3580 sub80 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 153 sub 740 -3580 sub81 E
+P src=cic3.dsg
+BLOCK 154 sub 1160 -3660 sub82 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 155 sub 1160 -3740 sub83 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 156 sub 1160 -3820 sub84 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 157 delay 1000 -3660 delay47 E
+P delay=1
+BLOCK 158 delay 1000 -3740 delay48 E
+P delay=2
+BLOCK 159 delay 1000 -3820 delay49 E
+P delay=3
+BLOCK 160 sub 1360 -3720 sub85 E
+P src=blocks/interleave4.dsg
+BLOCK 161 sub 1160 -3900 sub86 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 162 sub 740 -3900 sub87 E
+P src=cic3.dsg
+BLOCK 163 sub 1160 -3980 sub88 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 164 sub 1160 -4060 sub89 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 165 sub 1160 -4140 sub90 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 166 delay 1000 -3980 delay50 E
+P delay=1
+BLOCK 167 delay 1000 -4060 delay51 E
+P delay=2
+BLOCK 168 delay 1000 -4140 delay52 E
+P delay=3
+BLOCK 169 sub 1360 -4040 sub91 E
+P src=blocks/interleave4.dsg
+BLOCK 170 sub 1160 -4220 sub92 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 171 sub 740 -4220 sub93 E
+P src=cic3.dsg
+BLOCK 172 sub 1160 -4300 sub94 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 173 sub 1160 -4380 sub95 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 174 sub 1160 -4460 sub96 E
+P src=/home/luca/fir/sims/fir128.dsg
+BLOCK 175 delay 1000 -4300 delay53 E
+P delay=1
+BLOCK 176 delay 1000 -4380 delay54 E
+P delay=2
+BLOCK 177 delay 1000 -4460 delay55 E
+P delay=3
+BLOCK 178 sub 1360 -4360 sub97 E
+P src=blocks/interleave4.dsg
+BLOCK 179 delay 580 -2300 delay56 E
+P delay=9
+BLOCK 180 delay 580 -2620 delay57 E
+P delay=10
+BLOCK 181 delay 580 -2940 delay58 E
+P delay=11
+BLOCK 182 delay 580 -3260 delay59 E
+P delay=12
+BLOCK 183 delay 580 -3580 delay60 E
+P delay=13
+BLOCK 184 delay 580 -3900 delay61 E
+P delay=14
+BLOCK 185 delay 580 -4220 delay62 E
+P delay=15
+BLOCK 186 delay 580 -1980 delay63 E
+P delay=8
+BLOCK 188 sub 2060 -2080 interleave4_3 E
+P src=blocks/interleave4.dsg
+BLOCK 189 sub 1960 -1860 interleave4_4 E
+P src=blocks/interleave4.dsg
+BLOCK 190 sub 1920 -1660 interleave4_5 E
+P src=blocks/interleave4.dsg
+BLOCK 191 sub 2140 -2280 sub46 E
+P src=blocks/interleave4.dsg
+BLOCK 192 sub 2300 480 interleave4_2 E
+P src=blocks/interleave4.dsg
+BLOCK 193 sub 1000 980 sub47 E
+P src=blocks/interleave4.dsg
+BLOCK 194 sub 960 1140 sub48 E
+P src=blocks/interleave4.dsg
+BLOCK 195 sub 900 1300 sub49 E
+P src=blocks/interleave4.dsg
+BLOCK 196 sub 1040 820 sub98 E
+P src=blocks/interleave4.dsg
+BLOCK 197 sub 1280 1180 interleave4_6 E
+P src=blocks/interleave4.dsg
+BLOCK 199 constant 180 580 constant1 E
+P value=1
+WIRE 2 5 w=24
+WIRE 5 4 w=28
+WIRE 13 10 w=28
+WIRE 12 9 w=28
+WIRE 11 8 w=28
+WIRE 5 11
+WIRE 5 12
+WIRE 5 13
+WIRE 10 23
+WIRE 9 23 0 1
+WIRE 8 23 0 2
+WIRE 4 23 0 3
+WIRE 30 29 w=28
+WIRE 36 33 w=28
+WIRE 35 32 w=28
+WIRE 34 31 w=28
+WIRE 30 34
+WIRE 30 35
+WIRE 30 36
+WIRE 33 37
+WIRE 32 37 0 1
+WIRE 31 37 0 2
+WIRE 29 37 0 3
+WIRE 39 38 w=28
+WIRE 45 42 w=28
+WIRE 44 41 w=28
+WIRE 43 40 w=28
+WIRE 39 43
+WIRE 39 44
+WIRE 39 45
+WIRE 42 46
+WIRE 41 46 0 1
+WIRE 40 46 0 2
+WIRE 38 46 0 3
+WIRE 48 47 w=28
+WIRE 54 51 w=28
+WIRE 53 50 w=28
+WIRE 52 49 w=28
+WIRE 48 52
+WIRE 48 53
+WIRE 48 54
+WIRE 51 55
+WIRE 50 55 0 1
+WIRE 49 55 0 2
+WIRE 47 55 0 3
+WIRE 57 56 w=28
+WIRE 63 60 w=28
+WIRE 62 59 w=28
+WIRE 61 58 w=28
+WIRE 57 61
+WIRE 57 62
+WIRE 57 63
+WIRE 60 64
+WIRE 59 64 0 1
+WIRE 58 64 0 2
+WIRE 56 64 0 3
+WIRE 66 65 w=28
+WIRE 72 69 w=28
+WIRE 71 68 w=28
+WIRE 70 67 w=28
+WIRE 66 70
+WIRE 66 71
+WIRE 66 72
+WIRE 69 73
+WIRE 68 73 0 1
+WIRE 67 73 0 2
+WIRE 65 73 0 3
+WIRE 75 74 w=28
+WIRE 81 78 w=28
+WIRE 80 77 w=28
+WIRE 79 76 w=28
+WIRE 75 79
+WIRE 75 80
+WIRE 75 81
+WIRE 78 82
+WIRE 77 82 0 1
+WIRE 76 82 0 2
+WIRE 74 82 0 3
+WIRE 84 83 w=28
+WIRE 90 87 w=28
+WIRE 89 86 w=28
+WIRE 88 85 w=28
+WIRE 84 88
+WIRE 84 89
+WIRE 84 90
+WIRE 87 91
+WIRE 86 91 0 1
+WIRE 85 91 0 2
+WIRE 83 91 0 3
+WIRE 92 30
+WIRE 93 39
+WIRE 94 48
+WIRE 95 57
+WIRE 96 66
+WIRE 97 75
+WIRE 98 84
+WIRE 2 92
+WIRE 2 93
+WIRE 2 94
+WIRE 2 95
+WIRE 2 96
+WIRE 2 97
+WIRE 2 98
+WIRE 108 107 w=28
+WIRE 114 111 w=28
+WIRE 113 110 w=28
+WIRE 112 109 w=28
+WIRE 108 112
+WIRE 108 113
+WIRE 108 114
+WIRE 111 115
+WIRE 110 115 0 1
+WIRE 109 115 0 2
+WIRE 107 115 0 3
+WIRE 117 116 w=28
+WIRE 123 120 w=28
+WIRE 122 119 w=28
+WIRE 121 118 w=28
+WIRE 117 121
+WIRE 117 122
+WIRE 117 123
+WIRE 120 124
+WIRE 119 124 0 1
+WIRE 118 124 0 2
+WIRE 116 124 0 3
+WIRE 126 125 w=28
+WIRE 132 129 w=28
+WIRE 131 128 w=28
+WIRE 130 127 w=28
+WIRE 126 130
+WIRE 126 131
+WIRE 126 132
+WIRE 129 133
+WIRE 128 133 0 1
+WIRE 127 133 0 2
+WIRE 125 133 0 3
+WIRE 135 134 w=28
+WIRE 141 138 w=28
+WIRE 140 137 w=28
+WIRE 139 136 w=28
+WIRE 135 139
+WIRE 135 140
+WIRE 135 141
+WIRE 138 142
+WIRE 137 142 0 1
+WIRE 136 142 0 2
+WIRE 134 142 0 3
+WIRE 144 143 w=28
+WIRE 150 147 w=28
+WIRE 149 146 w=28
+WIRE 148 145 w=28
+WIRE 144 148
+WIRE 144 149
+WIRE 144 150
+WIRE 147 151
+WIRE 146 151 0 1
+WIRE 145 151 0 2
+WIRE 143 151 0 3
+WIRE 153 152 w=28
+WIRE 159 156 w=28
+WIRE 158 155 w=28
+WIRE 157 154 w=28
+WIRE 153 157
+WIRE 153 158
+WIRE 153 159
+WIRE 156 160
+WIRE 155 160 0 1
+WIRE 154 160 0 2
+WIRE 152 160 0 3
+WIRE 162 161 w=28
+WIRE 168 165 w=28
+WIRE 167 164 w=28
+WIRE 166 163 w=28
+WIRE 162 166
+WIRE 162 167
+WIRE 162 168
+WIRE 165 169
+WIRE 164 169 0 1
+WIRE 163 169 0 2
+WIRE 161 169 0 3
+WIRE 171 170 w=28
+WIRE 177 174 w=28
+WIRE 176 173 w=28
+WIRE 175 172 w=28
+WIRE 171 175
+WIRE 171 176
+WIRE 171 177
+WIRE 174 178
+WIRE 173 178 0 1
+WIRE 172 178 0 2
+WIRE 170 178 0 3
+WIRE 179 117
+WIRE 180 126
+WIRE 181 135
+WIRE 182 144
+WIRE 183 153
+WIRE 184 162
+WIRE 185 171
+WIRE 186 108
+WIRE 2 186
+WIRE 2 179
+WIRE 2 180
+WIRE 2 181
+WIRE 2 182
+WIRE 2 183
+WIRE 2 185
+WIRE 2 184
+WIRE 169 188
+WIRE 55 191 0 3
+WIRE 91 191 0 2
+WIRE 178 191
+WIRE 142 191 0 1
+WIRE 133 188 0 1
+WIRE 82 188 0 2
+WIRE 46 188 0 3
+WIRE 160 189
+WIRE 124 189 0 1
+WIRE 73 189 0 2
+WIRE 37 189 0 3
+WIRE 151 190
+WIRE 115 190 0 1
+WIRE 64 190 0 2
+WIRE 23 190 0 3
+WIRE 191 192
+WIRE 188 192 0 1
+WIRE 189 192 0 2
+WIRE 190 192 0 3
+WIRE 192 3
+WIRE 171 196
+WIRE 162 193
+WIRE 153 194
+WIRE 144 195
+WIRE 135 196 0 1
+WIRE 126 193 0 1
+WIRE 117 194 0 1
+WIRE 108 195 0 1
+WIRE 84 196 0 2
+WIRE 75 193 0 2
+WIRE 66 194 0 2
+WIRE 57 195 0 2
+WIRE 48 196 0 3
+WIRE 39 193 0 3
+WIRE 30 194 0 3
+WIRE 5 195 0 3
+WIRE 197 28
+WIRE 196 197
+WIRE 193 197 0 1
+WIRE 194 197 0 2
+WIRE 195 197 0 3
+WIRE 199 2

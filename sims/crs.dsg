@@ -1,28 +1,92 @@
 DSPSIM 1
 FS 2440000
-BLOCK 18 dataout 1000 1040 dataout3 E
-P file=cic1.csv
 BLOCK 19 sub 760 920 cic1_1 E
 P src=cic1.dsg
-BLOCK 28 sub 1000 920 cheby7_1 E
+BLOCK 28 sub 940 920 cheby7_1 E
 P src=cheby7.dsg
-BLOCK 29 dataout 1380 920 dataout1 E
+BLOCK 29 dataout 2140 360 dataout1 E
 P file=out.csv
-BLOCK 30 sub 1200 920 fir64_1 E
-P src=fir64.dsg
-BLOCK 35 dataout 1200 1040 dataout2 E
+BLOCK 35 dataout 1600 360 dataout2 E
 P file=cheby7.csv
-BLOCK 36 dataout 760 1040 dataout4 E
-P file=in.csv
 BLOCK 42 gain 560 920 gain1 E
 P value=8388607
-BLOCK 44 constant 400 920 constant1 E
-P value=1
-WIRE 19 18 w=28
+BLOCK 45 sub 1420 920 fir128_1 E
+P src=fir128.dsg
+BLOCK 47 impulse 360 920 impulse1 E
+BLOCK 48 sub 1420 780 sub1 E
+P src=fir128.dsg
+BLOCK 49 sub 1420 620 sub2 E
+P src=fir128.dsg
+BLOCK 50 sub 1420 460 sub3 E
+P src=fir128.dsg
+BLOCK 51 delay 1280 840 delay1 N
+P delay=1
+BLOCK 52 delay 1280 700 delay2 N
+P delay=1
+BLOCK 53 delay 1280 540 delay3 N
+P delay=1
+BLOCK 55 sub 940 240 sub4 E
+P src=cheby7.dsg
+BLOCK 57 sub 1420 240 sub5 E
+P src=fir128.dsg
+BLOCK 59 sub 1420 80 sub6 E
+P src=fir128.dsg
+BLOCK 60 sub 1420 -80 sub7 E
+P src=fir128.dsg
+BLOCK 61 sub 1420 -240 sub8 E
+P src=fir128.dsg
+BLOCK 62 delay 1300 160 delay4 N
+P delay=1
+BLOCK 63 delay 1300 -20 delay5 N
+P delay=1
+BLOCK 64 delay 1300 -180 delay6 N
+P delay=1
+BLOCK 65 delay 860 580 delay7 N
+P delay=1
+BLOCK 66 sub 1300 360 interleave2_1 E
+P src=blocks/interleave2.dsg
+BLOCK 84 sub 1660 -40 interleave4_1 E
+P src=blocks/interleave4.dsg
+BLOCK 85 sub 1680 660 sub9 E
+P src=blocks/interleave4.dsg
+BLOCK 86 sub 1880 360 interleave2_2 E
+P src=blocks/interleave2.dsg
+BLOCK 87 rshift 1120 920 rshift1 E
+P value=0
+BLOCK 88 rshift 1120 240 rshift2 E
+P value=0
 WIRE 19 28 w=28
-WIRE 28 30 w=27
-WIRE 30 29 w=32
-WIRE 28 35 w=28
 WIRE 42 19 w=24
-WIRE 42 36 w=24
-WIRE 44 42
+WIRE 47 42
+WIRE 51 48
+WIRE 51 52
+WIRE 52 53
+WIRE 53 50
+WIRE 52 49
+WIRE 62 59
+WIRE 62 63
+WIRE 63 64
+WIRE 64 61
+WIRE 63 60
+WIRE 19 65
+WIRE 65 55
+WIRE 66 35
+WIRE 61 84
+WIRE 60 84 0 1
+WIRE 59 84 0 2
+WIRE 57 84 0 3
+WIRE 50 85
+WIRE 49 85 0 1
+WIRE 48 85 0 2
+WIRE 45 85 0 3
+WIRE 84 86
+WIRE 85 86 0 1
+WIRE 86 29
+WIRE 55 88
+WIRE 88 62
+WIRE 88 57
+WIRE 28 87
+WIRE 87 51
+WIRE 87 45
+WIRE 87 66 0 1
+WIRE 88 66

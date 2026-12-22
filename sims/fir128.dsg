@@ -1,1104 +1,1914 @@
 DSPSIM 1
 MACRO B=36
-BLOCK 1 constant 160 100 constant1 E
-P value=-157
-BLOCK 2 sub 340 140 mux4_1 E
-P src=blocks/mux4.dsg
-BLOCK 3 multiplier 440 240 multiplier1 S
-BLOCK 5 sum 440 400 sum1 S
-P inputs=2
-BLOCK 6 sub 340 320 mux4_2 E
-P src=blocks/mux4.dsg
-BLOCK 7 constant 160 340 constant2 E
-P value=0
-BLOCK 8 delay 540 480 delay1 E
-P delay=1
-BLOCK 10 delay 960 480 delay2 E
-P delay=1
-BLOCK 14 sum 860 400 sum2 S
-P inputs=2
-BLOCK 15 multiplier 860 240 multiplier2 S
-BLOCK 16 constant 580 100 constant3 E
-P value=-936
-BLOCK 17 sub 760 140 sub1 E
-P src=blocks/mux4.dsg
-BLOCK 18 sub 760 320 sub2 E
-P src=blocks/mux4.dsg
-BLOCK 19 constant 580 140 constant4 E
-P value=-775
-BLOCK 20 constant 580 180 constant5 E
-P value=-534
-BLOCK 21 constant 580 220 constant6 E
-P value=-314
-BLOCK 22 constant 160 140 constant7 E
-P value=-66
-BLOCK 23 constant 160 180 constant8 E
-P value=-21
-BLOCK 24 constant 160 220 constant9 E
-P value=-5
-BLOCK 30 delay -40 0 delay3 E
-P delay=0
-BLOCK 31 decimator 4100 2740 decimator1 E
+MACRO L=1
+MACRO A=27
+BLOCK 31 decimator 8060 2660 decimator1 E
 P ratio=4
-BLOCK 35 inport -260 0 inport1 E
+BLOCK 35 inport -320 0 inport1 E
 P index=1
-BLOCK 36 outport 4340 2740 outport1 E
+BLOCK 36 outport 8220 2660 outport1 E
 P index=1
-BLOCK 37 constant 1020 100 constant10 E
-P value=2413
-BLOCK 38 sub 1200 140 sub3 E
+BLOCK 173 rshift 7900 2660 rshift1 E
+P value=4
+BLOCK 378 constant 880 160 constant134 E
+P value=-12361
+BLOCK 379 constant 880 200 constant135 E
+P value=-22297
+BLOCK 380 constant 880 240 constant136 E
+P value=-34673
+BLOCK 381 constant 880 280 constant137 E
+P value=-46345
+BLOCK 382 constant 1840 160 constant138 E
+P value=-51350
+BLOCK 383 sub 2020 200 sub64 E
 P src=blocks/mux4.dsg
-BLOCK 39 multiplier 1300 240 multiplier3 S
-BLOCK 40 sum 1300 400 sum3 S
+BLOCK 384 constant 2800 160 constant139 E
+P value=124675
+BLOCK 385 sub 2980 200 sub65 E
+P src=blocks/mux4.dsg
+BLOCK 386 constant 2800 200 constant140 E
+P value=204609
+BLOCK 387 constant 2800 240 constant141 E
+P value=257064
+BLOCK 388 constant 2800 280 constant142 E
+P value=245442
+BLOCK 389 constant 1840 200 constant143 E
+P value=-41809
+BLOCK 390 constant 1840 240 constant144 E
+P value=-10085
+BLOCK 391 constant 1840 280 constant145 E
+P value=47207
+BLOCK 392 constant 3760 160 constant146 E
+P value=138410
+BLOCK 393 sub 3940 200 sub66 E
+P src=blocks/mux4.dsg
+BLOCK 394 constant 4720 160 constant147 E
+P value=-863065
+BLOCK 395 sub 4900 200 sub67 E
+P src=blocks/mux4.dsg
+BLOCK 396 constant 4720 200 constant148 E
+P value=-842746
+BLOCK 397 constant 4720 240 constant149 E
+P value=-515467
+BLOCK 398 constant 4720 280 constant150 E
+P value=127705
+BLOCK 399 constant 3760 200 constant151 E
+P value=-74060
+BLOCK 400 constant 3760 240 constant152 E
+P value=-365273
+BLOCK 401 constant 3760 280 constant153 E
+P value=-664259
+BLOCK 402 constant 5680 160 constant154 E
+P value=980644
+BLOCK 403 sub 5860 200 sub68 E
+P src=blocks/mux4.dsg
+BLOCK 404 constant 6640 160 constant155 E
+P value=1296089
+BLOCK 405 constant 6640 200 constant156 E
+P value=-381601
+BLOCK 406 constant 6640 240 constant157 E
+P value=-2477464
+BLOCK 407 constant 6640 280 constant158 E
+P value=-4390426
+BLOCK 408 constant 5680 200 constant159 E
+P value=1816852
+BLOCK 409 constant 5680 240 constant160 E
+P value=2329237
+BLOCK 410 constant 5680 280 constant161 E
+P value=2216059
+BLOCK 416 constant -80 900 constant166 E
+P value=-5393570
+BLOCK 417 sub 100 940 sub70 E
+P src=blocks/mux4.dsg
+BLOCK 418 constant 880 900 constant167 E
+P value=5851055
+BLOCK 419 sub 1060 940 sub71 E
+P src=blocks/mux4.dsg
+BLOCK 420 constant 880 940 constant168 E
+P value=9596806
+BLOCK 421 constant 880 980 constant169 E
+P value=11108914
+BLOCK 422 constant 880 1020 constant170 E
+P value=9278536
+BLOCK 423 constant -80 940 constant171 E
+P value=-4858809
+BLOCK 424 constant -80 980 constant172 E
+P value=-2513452
+BLOCK 425 constant -80 1020 constant173 E
+P value=1357158
+BLOCK 426 constant 1840 900 constant174 E
+P value=3858973
+BLOCK 427 sub 2020 940 sub72 E
+P src=blocks/mux4.dsg
+BLOCK 428 constant 2800 900 constant175 E
+P value=-21023653
+BLOCK 429 sub 2980 940 sub73 E
+P src=blocks/mux4.dsg
+BLOCK 430 constant 2800 940 constant176 E
+P value=-15988876
+BLOCK 431 constant 2800 980 constant177 E
+P value=-4403323
+BLOCK 432 constant 2800 1020 constant178 E
+P value=11439823
+BLOCK 433 constant 1840 940 constant179 E
+P value=-4227909
+BLOCK 434 constant 1840 980 constant180 E
+P value=-12916298
+BLOCK 435 constant 1840 1020 constant181 E
+P value=-19423161
+BLOCK 436 constant 3760 900 constant182 E
+P value=27287979
+BLOCK 437 sub 3940 940 sub74 E
+P src=blocks/mux4.dsg
+BLOCK 438 constant 4720 900 constant183 E
+P value=2056366
+BLOCK 439 sub 4900 940 sub75 E
+P src=blocks/mux4.dsg
+BLOCK 440 constant 4720 940 constant184 E
+P value=-29271010
+BLOCK 441 constant 4720 980 constant185 E
+P value=-59506653
+BLOCK 442 constant 4720 1020 constant186 E
+P value=-78526917
+BLOCK 443 constant 3760 940 constant187 E
+P value=37876457
+BLOCK 444 constant 3760 980 constant188 E
+P value=38409749
+BLOCK 445 constant 3760 1020 constant189 E
+P value=26210995
+BLOCK 446 constant 5680 900 constant190 E
+P value=-76761260
+BLOCK 447 sub 5860 940 sub76 E
+P src=blocks/mux4.dsg
+BLOCK 448 constant 6640 900 constant191 E
+P value=181694640
+BLOCK 449 sub 6820 940 sub77 E
+P src=blocks/mux4.dsg
+BLOCK 450 constant 6640 940 constant192 E
+P value=270832480
+BLOCK 451 constant 6640 980 constant193 E
+P value=341335558
+BLOCK 452 constant 6640 1020 constant194 E
+P value=380247923
+BLOCK 453 constant 5680 940 constant195 E
+P value=-47818536
+BLOCK 454 constant 5680 980 constant196 E
+P value=9376480
+BLOCK 455 constant 5680 1020 constant197 E
+P value=89573577
+BLOCK 456 constant -80 1660 constant198 E
+P value=380247923
+BLOCK 457 sub 100 1700 sub78 E
+P src=blocks/mux4.dsg
+BLOCK 458 constant 880 1660 constant199 E
+P value=89573577
+BLOCK 459 sub 1060 1700 sub79 E
+P src=blocks/mux4.dsg
+BLOCK 460 constant 880 1700 constant200 E
+P value=9376480
+BLOCK 461 constant 880 1740 constant201 E
+P value=-47818536
+BLOCK 462 constant 880 1780 constant202 E
+P value=-76761260
+BLOCK 463 constant -80 1700 constant203 E
+P value=341335558
+BLOCK 464 constant -80 1740 constant204 E
+P value=270832480
+BLOCK 465 constant -80 1780 constant205 E
+P value=181694640
+BLOCK 466 constant 1840 1660 constant206 E
+P value=-78526917
+BLOCK 467 sub 2020 1700 sub80 E
+P src=blocks/mux4.dsg
+BLOCK 468 constant 2800 1660 constant207 E
+P value=26210995
+BLOCK 469 sub 2980 1700 sub81 E
+P src=blocks/mux4.dsg
+BLOCK 470 constant 2800 1700 constant208 E
+P value=38409749
+BLOCK 471 constant 2800 1740 constant209 E
+P value=37876457
+BLOCK 472 constant 2800 1780 constant210 E
+P value=27287979
+BLOCK 473 constant 1840 1700 constant211 E
+P value=-59506653
+BLOCK 474 constant 1840 1740 constant212 E
+P value=-29271010
+BLOCK 475 constant 1840 1780 constant213 E
+P value=2056366
+BLOCK 476 constant 3760 1660 constant214 E
+P value=11439823
+BLOCK 477 sub 3940 1700 sub82 E
+P src=blocks/mux4.dsg
+BLOCK 478 constant 4720 1660 constant215 E
+P value=-19423161
+BLOCK 479 sub 4900 1700 sub83 E
+P src=blocks/mux4.dsg
+BLOCK 480 constant 4720 1700 constant216 E
+P value=-12916298
+BLOCK 481 constant 4720 1740 constant217 E
+P value=-4227909
+BLOCK 482 constant 4720 1780 constant218 E
+P value=3858973
+BLOCK 483 constant 3760 1700 constant219 E
+P value=-4403323
+BLOCK 484 constant 3760 1740 constant220 E
+P value=-15988876
+BLOCK 485 constant 3760 1780 constant221 E
+P value=-21023653
+BLOCK 486 constant 5680 1660 constant222 E
+P value=9278536
+BLOCK 487 sub 5860 1700 sub84 E
+P src=blocks/mux4.dsg
+BLOCK 488 constant 6640 1660 constant223 E
+P value=1357158
+BLOCK 489 sub 6820 1700 sub85 E
+P src=blocks/mux4.dsg
+BLOCK 490 constant 6640 1700 constant224 E
+P value=-2513452
+BLOCK 491 constant 6640 1740 constant225 E
+P value=-4858809
+BLOCK 492 constant 6640 1780 constant226 E
+P value=-5393570
+BLOCK 493 constant 5680 1700 constant227 E
+P value=11108914
+BLOCK 494 constant 5680 1740 constant228 E
+P value=9596806
+BLOCK 495 constant 5680 1780 constant229 E
+P value=5851055
+BLOCK 496 constant -80 2420 constant230 E
+P value=-4390426
+BLOCK 497 sub 100 2460 sub86 E
+P src=blocks/mux4.dsg
+BLOCK 498 constant 880 2420 constant231 E
+P value=2216059
+BLOCK 499 sub 1060 2460 sub87 E
+P src=blocks/mux4.dsg
+BLOCK 500 constant 880 2460 constant232 E
+P value=2329237
+BLOCK 501 constant 880 2500 constant233 E
+P value=1816852
+BLOCK 502 constant 880 2540 constant234 E
+P value=980644
+BLOCK 503 constant -80 2460 constant235 E
+P value=-2477464
+BLOCK 504 constant -80 2500 constant236 E
+P value=-381601
+BLOCK 505 constant -80 2540 constant237 E
+P value=1296089
+BLOCK 506 constant 1840 2420 constant238 E
+P value=127705
+BLOCK 507 sub 2020 2460 sub88 E
+P src=blocks/mux4.dsg
+BLOCK 508 constant 2800 2420 constant239 E
+P value=-664259
+BLOCK 509 sub 2980 2460 sub89 E
+P src=blocks/mux4.dsg
+BLOCK 510 constant 2800 2460 constant240 E
+P value=-365273
+BLOCK 511 constant 2800 2500 constant241 E
+P value=-74060
+BLOCK 512 constant 2800 2540 constant242 E
+P value=138410
+BLOCK 513 constant 1840 2460 constant243 E
+P value=-515467
+BLOCK 514 constant 1840 2500 constant244 E
+P value=-842746
+BLOCK 515 constant 1840 2540 constant245 E
+P value=-863065
+BLOCK 516 constant 3760 2420 constant246 E
+P value=245442
+BLOCK 517 sub 3940 2460 sub90 E
+P src=blocks/mux4.dsg
+BLOCK 518 constant 4720 2420 constant247 E
+P value=47207
+BLOCK 519 sub 4900 2460 sub91 E
+P src=blocks/mux4.dsg
+BLOCK 520 constant 4720 2460 constant248 E
+P value=-10085
+BLOCK 521 constant 4720 2500 constant249 E
+P value=-41809
+BLOCK 522 constant 4720 2540 constant250 E
+P value=-51350
+BLOCK 523 constant 3760 2460 constant251 E
+P value=257064
+BLOCK 524 constant 3760 2500 constant252 E
+P value=204609
+BLOCK 525 constant 3760 2540 constant253 E
+P value=124675
+BLOCK 526 constant 5680 2420 constant254 E
+P value=-46345
+BLOCK 527 sub 5860 2460 sub92 E
+P src=blocks/mux4.dsg
+BLOCK 528 constant 6640 2420 constant255 E
+P value=-5866
+BLOCK 529 sub 6820 2460 sub93 E
+P src=blocks/mux4.dsg
+BLOCK 530 constant 6640 2460 constant256 E
+P value=-2267
+BLOCK 531 constant 6640 2500 constant257 E
+P value=-686
+BLOCK 532 constant 6640 2540 constant258 E
+P value=-111
+BLOCK 533 constant 5680 2460 constant259 E
+P value=-34673
+BLOCK 534 constant 5680 2500 constant260 E
+P value=-22297
+BLOCK 535 constant 5680 2540 constant261 E
+P value=-12361
+BLOCK 537 sub 100 200 sub1 E
+P src=blocks/mux4.dsg
+BLOCK 538 constant -60 160 constant1 E
+P value=-111
+BLOCK 539 constant -60 200 constant2 E
+P value=-686
+BLOCK 540 constant -60 240 constant3 E
+P value=-2267
+BLOCK 541 constant -60 280 constant4 E
+P value=-5866
+BLOCK 542 multiplier 560 280 multiplier1 S
+BLOCK 543 multiplier 300 280 multiplier2 S
+BLOCK 544 rshift 200 140 rshift3 N
+P value=17
+BLOCK 545 gain 460 140 gain2 W
+P value=-1
+BLOCK 546 sum 460 220 sum1 E
 P inputs=2
-BLOCK 41 sub 1200 320 sub4 E
-P src=blocks/mux4.dsg
-BLOCK 43 delay 1400 480 delay4 E
-P delay=1
-BLOCK 44 delay 1820 480 delay5 E
-P delay=1
-BLOCK 45 sum 1720 400 sum4 S
+BLOCK 547 sum 640 400 sum2 E
 P inputs=2
-BLOCK 46 multiplier 1720 240 multiplier4 S
-BLOCK 47 constant 1440 100 constant12 E
-P value=5483
-BLOCK 48 sub 1620 140 sub5 E
+BLOCK 548 rshift 460 340 rshift4 W
+P value=17
+BLOCK 549 sub 200 400 sub2 E
 P src=blocks/mux4.dsg
-BLOCK 49 sub 1620 320 sub6 E
-P src=blocks/mux4.dsg
-BLOCK 50 constant 1440 140 constant13 E
-P value=6838
-BLOCK 51 constant 1440 180 constant14 E
-P value=6173
-BLOCK 52 constant 1440 220 constant15 E
-P value=4415
-BLOCK 53 constant 1020 140 constant16 E
-P value=741
-BLOCK 54 constant 1020 180 constant17 E
-P value=-349
-BLOCK 55 constant 1020 220 constant18 E
-P value=-858
-BLOCK 56 constant 160 860 constant11 E
-P value=68205
-BLOCK 57 sub 340 900 sub7 E
-P src=blocks/mux4.dsg
-BLOCK 58 multiplier 440 1000 multiplier5 S
-BLOCK 59 sum 440 1160 sum5 S
-P inputs=2
-BLOCK 60 sub 340 1080 sub8 E
-P src=blocks/mux4.dsg
-BLOCK 62 delay 540 1240 delay6 E
-P delay=1
-BLOCK 63 delay 960 1240 delay7 E
-P delay=1
-BLOCK 64 sum 860 1160 sum6 S
-P inputs=2
-BLOCK 65 multiplier 860 1000 multiplier6 S
-BLOCK 66 constant 580 860 constant20 E
-P value=253824
-BLOCK 67 sub 760 900 sub9 E
-P src=blocks/mux4.dsg
-BLOCK 68 sub 760 1080 sub10 E
-P src=blocks/mux4.dsg
-BLOCK 69 constant 580 900 constant21 E
-P value=327189
-BLOCK 70 constant 580 940 constant22 E
-P value=299245
-BLOCK 71 constant 580 980 constant23 E
-P value=198837
-BLOCK 72 constant 160 900 constant24 E
-P value=-51406
-BLOCK 73 constant 160 940 constant25 E
-P value=-130806
-BLOCK 74 constant 160 980 constant26 E
-P value=-158168
-BLOCK 75 delay -20 740 delay8 E
+BLOCK 550 delay -40 0 delay1 E
 P delay=0
-BLOCK 76 constant 1020 860 constant27 E
-P value=-599576
-BLOCK 77 sub 1200 900 sub11 E
-P src=blocks/mux4.dsg
-BLOCK 78 multiplier 1300 1000 multiplier7 S
-BLOCK 79 sum 1300 1160 sum7 S
-P inputs=2
-BLOCK 80 sub 1200 1080 sub12 E
-P src=blocks/mux4.dsg
-BLOCK 81 delay 1400 1240 delay9 E
+BLOCK 551 lshift 400 440 lshift2 E
+P value=7
+BLOCK 552 delay 960 400 delay2 E
 P delay=1
-BLOCK 82 delay 1820 1240 delay10 E
-P delay=1
-BLOCK 83 sum 1720 1160 sum8 S
+BLOCK 553 rshift 800 400 rshift5 E
+P value=7
+BLOCK 554 multiplier 1520 280 multiplier3 S
+BLOCK 555 multiplier 1260 280 multiplier4 S
+BLOCK 556 rshift 1160 140 rshift6 N
+P value=17
+BLOCK 557 gain 1420 140 gain3 W
+P value=-1
+BLOCK 558 sum 1420 220 sum3 E
 P inputs=2
-BLOCK 84 multiplier 1720 1000 multiplier8 S
-BLOCK 85 constant 1440 860 constant28 E
-P value=406020
-BLOCK 86 sub 1620 900 sub13 E
-P src=blocks/mux4.dsg
-BLOCK 87 sub 1620 1080 sub14 E
-P src=blocks/mux4.dsg
-BLOCK 88 constant 1440 900 constant29 E
-P value=-75376
-BLOCK 89 constant 1440 940 constant30 E
-P value=-442892
-BLOCK 90 constant 1440 980 constant31 E
-P value=-621091
-BLOCK 91 constant 1020 900 constant32 E
-P value=-423367
-BLOCK 92 constant 1020 940 constant33 E
-P value=-170119
-BLOCK 93 constant 1020 980 constant34 E
-P value=77195
-BLOCK 94 constant 160 1600 constant35 E
-P value=5696083
-BLOCK 95 sub 340 1640 sub15 E
-P src=blocks/mux4.dsg
-BLOCK 96 multiplier 440 1740 multiplier9 S
-BLOCK 97 sum 440 1900 sum9 S
+BLOCK 559 sum 1600 400 sum4 E
 P inputs=2
-BLOCK 98 sub 340 1820 sub16 E
+BLOCK 560 rshift 1420 340 rshift7 W
+P value=17
+BLOCK 561 sub 1160 400 sub3 E
 P src=blocks/mux4.dsg
-BLOCK 100 delay 540 1980 delay11 E
-P delay=1
-BLOCK 101 delay 960 1980 delay12 E
-P delay=1
-BLOCK 102 sum 860 1900 sum10 S
-P inputs=2
-BLOCK 103 multiplier 860 1740 multiplier10 S
-BLOCK 104 constant 580 1600 constant37 E
-P value=-2294873
-BLOCK 105 sub 760 1640 sub17 E
-P src=blocks/mux4.dsg
-BLOCK 106 sub 760 1820 sub18 E
-P src=blocks/mux4.dsg
-BLOCK 107 constant 580 1640 constant38 E
-P value=-1362975
-BLOCK 108 constant 580 1680 constant39 E
-P value=418367
-BLOCK 109 constant 580 1720 constant40 E
-P value=2883899
-BLOCK 110 constant 160 1640 constant41 E
-P value=8405517
-BLOCK 111 constant 160 1680 constant42 E
-P value=10542874
-BLOCK 112 constant 160 1720 constant43 E
-P value=11720824
-BLOCK 113 delay -20 1480 delay13 E
+BLOCK 562 delay 1160 0 delay3 E
 P delay=0
-BLOCK 114 constant 1020 1600 constant44 E
-P value=-18167
-BLOCK 115 sub 1200 1640 sub19 E
-P src=blocks/mux4.dsg
-BLOCK 116 multiplier 1300 1740 multiplier11 S
-BLOCK 117 sum 1300 1900 sum11 S
-P inputs=2
-BLOCK 118 sub 1200 1820 sub20 E
-P src=blocks/mux4.dsg
-BLOCK 119 delay 1400 1980 delay14 E
+BLOCK 563 lshift 1360 440 lshift3 E
+P value=7
+BLOCK 564 delay 1920 400 delay4 E
 P delay=1
-BLOCK 120 delay 1820 1980 delay15 E
-P delay=1
-BLOCK 121 sum 1720 1900 sum12 S
+BLOCK 565 rshift 1760 400 rshift8 E
+P value=7
+BLOCK 566 sub 1060 200 sub4 E
+P src=blocks/mux4.dsg
+BLOCK 567 multiplier 2480 280 multiplier5 S
+BLOCK 568 multiplier 2220 280 multiplier6 S
+BLOCK 569 rshift 2120 140 rshift9 N
+P value=17
+BLOCK 570 gain 2380 140 gain4 W
+P value=-1
+BLOCK 571 sum 2380 220 sum5 E
 P inputs=2
-BLOCK 122 multiplier 1720 1740 multiplier12 S
-BLOCK 123 constant 1440 1600 constant45 E
-P value=870373
-BLOCK 124 sub 1620 1640 sub21 E
-P src=blocks/mux4.dsg
-BLOCK 125 sub 1620 1820 sub22 E
-P src=blocks/mux4.dsg
-BLOCK 126 constant 1440 1640 constant46 E
-P value=1160962
-BLOCK 127 constant 1440 1680 constant47 E
-P value=1139740
-BLOCK 128 constant 1440 1720 constant48 E
-P value=735535
-BLOCK 129 constant 1020 1640 constant49 E
-P value=-969204
-BLOCK 130 constant 1020 1680 constant50 E
-P value=-1864683
-BLOCK 131 constant 1020 1720 constant51 E
-P value=-2400774
-BLOCK 132 constant 160 2360 constant52 E
-P value=25493
-BLOCK 133 sub 340 2400 sub23 E
-P src=blocks/mux4.dsg
-BLOCK 134 multiplier 440 2500 multiplier13 S
-BLOCK 135 sum 440 2660 sum13 S
+BLOCK 572 sum 2560 400 sum6 E
 P inputs=2
-BLOCK 136 sub 340 2580 sub24 E
+BLOCK 573 rshift 2380 340 rshift10 W
+P value=17
+BLOCK 574 sub 2120 400 sub5 E
 P src=blocks/mux4.dsg
-BLOCK 138 delay 540 2740 delay16 E
-P delay=1
-BLOCK 139 delay 960 2740 delay17 E
-P delay=1
-BLOCK 140 sum 860 2660 sum14 S
-P inputs=2
-BLOCK 141 multiplier 860 2500 multiplier14 S
-BLOCK 142 constant 580 2360 constant54 E
-P value=35948
-BLOCK 143 sub 760 2400 sub25 E
-P src=blocks/mux4.dsg
-BLOCK 144 sub 760 2580 sub26 E
-P src=blocks/mux4.dsg
-BLOCK 145 constant 580 2400 constant55 E
-P value=57597
-BLOCK 146 constant 580 2440 constant56 E
-P value=67615
-BLOCK 147 constant 580 2480 constant57 E
-P value=58141
-BLOCK 148 constant 160 2400 constant58 E
-P value=-26985
-BLOCK 149 constant 160 2440 constant59 E
-P value=-87718
-BLOCK 150 constant 160 2480 constant60 E
-P value=-138349
-BLOCK 151 delay -20 2240 delay18 E
+BLOCK 575 delay 2120 0 delay5 E
 P delay=0
-BLOCK 152 constant 1020 2360 constant61 E
-P value=-24335
-BLOCK 153 sub 1200 2400 sub27 E
-P src=blocks/mux4.dsg
-BLOCK 154 multiplier 1300 2500 multiplier15 S
-BLOCK 155 sum 1300 2660 sum15 S
-P inputs=2
-BLOCK 156 sub 1200 2580 sub28 E
-P src=blocks/mux4.dsg
-BLOCK 157 delay 1400 2740 delay19 E
+BLOCK 576 lshift 2320 440 lshift4 E
+P value=7
+BLOCK 577 delay 2880 400 delay6 E
 P delay=1
-BLOCK 158 delay 1820 2740 delay20 E
-P delay=1
-BLOCK 159 sum 1720 2660 sum16 S
+BLOCK 578 rshift 2720 400 rshift11 E
+P value=7
+BLOCK 579 multiplier 3440 280 multiplier7 S
+BLOCK 580 multiplier 3180 280 multiplier8 S
+BLOCK 581 rshift 3080 140 rshift12 N
+P value=17
+BLOCK 582 gain 3340 140 gain5 W
+P value=-1
+BLOCK 583 sum 3340 220 sum7 E
 P inputs=2
-BLOCK 160 multiplier 1720 2500 multiplier16 S
-BLOCK 161 constant 1440 2360 constant62 E
-P value=1455
-BLOCK 162 sub 1620 2400 sub29 E
+BLOCK 584 sum 3520 400 sum8 E
+P inputs=2
+BLOCK 585 rshift 3340 340 rshift13 W
+P value=17
+BLOCK 586 sub 3080 400 sub6 E
 P src=blocks/mux4.dsg
-BLOCK 163 sub 1620 2580 sub30 E
+BLOCK 587 delay 3080 0 delay7 E
+P delay=0
+BLOCK 588 lshift 3280 440 lshift5 E
+P value=7
+BLOCK 589 delay 3840 400 delay9 E
+P delay=1
+BLOCK 590 rshift 3680 400 rshift14 E
+P value=7
+BLOCK 610 multiplier 4400 280 multiplier9 S
+BLOCK 611 multiplier 4140 280 multiplier10 S
+BLOCK 612 rshift 4040 140 rshift15 N
+P value=17
+BLOCK 613 gain 4300 140 gain6 W
+P value=-1
+BLOCK 614 sum 4300 220 sum9 E
+P inputs=2
+BLOCK 615 sum 4480 400 sum10 E
+P inputs=2
+BLOCK 616 rshift 4300 340 rshift16 W
+P value=17
+BLOCK 617 sub 4040 400 sub10 E
 P src=blocks/mux4.dsg
-BLOCK 164 constant 1440 2400 constant63 E
-P value=-5198
-BLOCK 165 constant 1440 2440 constant64 E
-P value=-13363
-BLOCK 166 constant 1440 2480 constant65 E
-P value=-20773
-BLOCK 167 constant 1020 2400 constant66 E
-P value=-20972
-BLOCK 168 constant 1020 2440 constant67 E
-P value=-8833
-BLOCK 169 constant 1020 2480 constant68 E
-P value=11449
-BLOCK 170 delay 160 620 delay21 W
+BLOCK 618 delay 4040 0 delay10 E
 P delay=0
-BLOCK 171 delay 160 1380 delay22 W
+BLOCK 619 lshift 4240 440 lshift6 E
+P value=7
+BLOCK 620 delay 4800 400 delay11 E
+P delay=1
+BLOCK 621 rshift 4640 400 rshift17 E
+P value=7
+BLOCK 622 multiplier 5360 280 multiplier11 S
+BLOCK 623 multiplier 5100 280 multiplier12 S
+BLOCK 624 rshift 5000 140 rshift18 N
+P value=17
+BLOCK 625 gain 5260 140 gain7 W
+P value=-1
+BLOCK 626 sum 5260 220 sum11 E
+P inputs=2
+BLOCK 627 sum 5440 400 sum12 E
+P inputs=2
+BLOCK 628 rshift 5260 340 rshift19 W
+P value=17
+BLOCK 629 sub 5000 400 sub11 E
+P src=blocks/mux4.dsg
+BLOCK 630 delay 5000 0 delay12 E
 P delay=0
-BLOCK 172 delay 160 2140 delay23 W
+BLOCK 631 lshift 5200 440 lshift7 E
+P value=7
+BLOCK 632 delay 5760 400 delay14 E
+P delay=1
+BLOCK 633 rshift 5600 400 rshift20 E
+P value=7
+BLOCK 635 multiplier 6320 280 multiplier13 S
+BLOCK 636 multiplier 6060 280 multiplier14 S
+BLOCK 637 rshift 5960 140 rshift21 N
+P value=17
+BLOCK 638 gain 6220 140 gain8 W
+P value=-1
+BLOCK 639 sum 6220 220 sum13 E
+P inputs=2
+BLOCK 640 sum 6400 400 sum14 E
+P inputs=2
+BLOCK 641 rshift 6220 340 rshift22 W
+P value=17
+BLOCK 642 sub 5960 400 sub13 E
+P src=blocks/mux4.dsg
+BLOCK 643 delay 5960 0 delay15 E
 P delay=0
-BLOCK 173 rshift 3900 2740 rshift1 E
+BLOCK 644 lshift 6160 440 lshift8 E
+P value=7
+BLOCK 645 delay 6720 400 delay16 E
+P delay=1
+BLOCK 646 rshift 6560 400 rshift23 E
+P value=7
+BLOCK 647 multiplier 7280 280 multiplier15 S
+BLOCK 648 multiplier 7020 280 multiplier16 S
+BLOCK 649 rshift 6920 140 rshift24 N
+P value=17
+BLOCK 650 gain 7180 140 gain9 W
+P value=-1
+BLOCK 651 sum 7180 220 sum15 E
+P inputs=2
+BLOCK 652 sum 7360 400 sum16 E
+P inputs=2
+BLOCK 653 rshift 7180 340 rshift25 W
+P value=17
+BLOCK 654 sub 6920 400 sub14 E
+P src=blocks/mux4.dsg
+BLOCK 655 delay 6920 0 delay17 E
+P delay=0
+BLOCK 656 lshift 7120 440 lshift9 E
+P value=7
+BLOCK 657 delay 7680 400 delay19 E
+P delay=1
+BLOCK 658 rshift 7520 400 rshift26 E
+P value=7
+BLOCK 659 sub 6820 200 sub7 E
+P src=blocks/mux4.dsg
+BLOCK 698 multiplier 560 1020 multiplier17 S
+BLOCK 699 multiplier 300 1020 multiplier18 S
+BLOCK 700 rshift 220 880 rshift27 N
+P value=17
+BLOCK 701 gain 460 880 gain10 W
+P value=-1
+BLOCK 702 sum 460 960 sum17 E
+P inputs=2
+BLOCK 703 sum 640 1140 sum18 E
+P inputs=2
+BLOCK 704 rshift 460 1080 rshift28 W
+P value=17
+BLOCK 705 sub 200 1140 sub18 E
+P src=blocks/mux4.dsg
+BLOCK 706 delay -20 740 delay20 E
+P delay=0
+BLOCK 707 lshift 400 1180 lshift10 E
+P value=7
+BLOCK 708 delay 960 1140 delay21 E
+P delay=1
+BLOCK 709 rshift 800 1140 rshift29 E
+P value=7
+BLOCK 710 multiplier 1520 1020 multiplier19 S
+BLOCK 711 multiplier 1260 1020 multiplier20 S
+BLOCK 712 rshift 1160 880 rshift30 N
+P value=17
+BLOCK 713 gain 1420 880 gain11 W
+P value=-1
+BLOCK 714 sum 1420 960 sum19 E
+P inputs=2
+BLOCK 715 sum 1600 1140 sum20 E
+P inputs=2
+BLOCK 716 rshift 1420 1080 rshift31 W
+P value=17
+BLOCK 717 sub 1160 1140 sub19 E
+P src=blocks/mux4.dsg
+BLOCK 718 delay 1160 740 delay22 E
+P delay=0
+BLOCK 719 lshift 1360 1180 lshift11 E
+P value=7
+BLOCK 720 delay 1920 1140 delay23 E
+P delay=1
+BLOCK 721 rshift 1760 1140 rshift32 E
+P value=7
+BLOCK 723 multiplier 2480 1020 multiplier21 S
+BLOCK 724 multiplier 2220 1020 multiplier22 S
+BLOCK 725 rshift 2120 880 rshift33 N
+P value=17
+BLOCK 726 gain 2380 880 gain12 W
+P value=-1
+BLOCK 727 sum 2380 960 sum21 E
+P inputs=2
+BLOCK 728 sum 2560 1140 sum22 E
+P inputs=2
+BLOCK 729 rshift 2380 1080 rshift36 W
+P value=17
+BLOCK 730 sub 2120 1140 sub21 E
+P src=blocks/mux4.dsg
+BLOCK 731 delay 2120 740 delay24 E
+P delay=0
+BLOCK 732 lshift 2320 1180 lshift12 E
+P value=7
+BLOCK 733 delay 2880 1140 delay25 E
+P delay=1
+BLOCK 734 rshift 2720 1140 rshift37 E
+P value=7
+BLOCK 735 multiplier 3440 1020 multiplier23 S
+BLOCK 736 multiplier 3180 1020 multiplier24 S
+BLOCK 737 rshift 3080 880 rshift38 N
+P value=17
+BLOCK 738 gain 3340 880 gain13 W
+P value=-1
+BLOCK 739 sum 3340 960 sum23 E
+P inputs=2
+BLOCK 740 sum 3520 1140 sum24 E
+P inputs=2
+BLOCK 741 rshift 3340 1080 rshift39 W
+P value=17
+BLOCK 742 sub 3080 1140 sub22 E
+P src=blocks/mux4.dsg
+BLOCK 743 delay 3080 740 delay26 E
+P delay=0
+BLOCK 744 lshift 3280 1180 lshift13 E
+P value=7
+BLOCK 745 delay 3840 1140 delay27 E
+P delay=1
+BLOCK 746 rshift 3680 1140 rshift40 E
+P value=7
+BLOCK 747 multiplier 4400 1020 multiplier25 S
+BLOCK 748 multiplier 4140 1020 multiplier26 S
+BLOCK 749 rshift 4040 880 rshift41 N
+P value=17
+BLOCK 750 gain 4300 880 gain14 W
+P value=-1
+BLOCK 751 sum 4300 960 sum25 E
+P inputs=2
+BLOCK 752 sum 4480 1140 sum26 E
+P inputs=2
+BLOCK 753 rshift 4300 1080 rshift42 W
+P value=17
+BLOCK 754 sub 4040 1140 sub23 E
+P src=blocks/mux4.dsg
+BLOCK 755 delay 4040 740 delay28 E
+P delay=0
+BLOCK 756 lshift 4240 1180 lshift14 E
+P value=7
+BLOCK 757 delay 4800 1140 delay29 E
+P delay=1
+BLOCK 758 rshift 4640 1140 rshift43 E
+P value=7
+BLOCK 759 multiplier 5360 1020 multiplier27 S
+BLOCK 760 multiplier 5100 1020 multiplier28 S
+BLOCK 761 rshift 5000 880 rshift44 N
+P value=17
+BLOCK 762 gain 5260 880 gain15 W
+P value=-1
+BLOCK 763 sum 5260 960 sum27 E
+P inputs=2
+BLOCK 764 sum 5440 1140 sum28 E
+P inputs=2
+BLOCK 765 rshift 5260 1080 rshift45 W
+P value=17
+BLOCK 766 sub 5000 1140 sub24 E
+P src=blocks/mux4.dsg
+BLOCK 767 delay 5000 740 delay30 E
+P delay=0
+BLOCK 768 lshift 5200 1180 lshift15 E
+P value=7
+BLOCK 769 delay 5760 1140 delay31 E
+P delay=1
+BLOCK 770 rshift 5600 1140 rshift46 E
+P value=7
+BLOCK 771 multiplier 6320 1020 multiplier29 S
+BLOCK 772 multiplier 6060 1020 multiplier30 S
+BLOCK 773 rshift 5960 880 rshift47 N
+P value=17
+BLOCK 774 gain 6220 880 gain16 W
+P value=-1
+BLOCK 775 sum 6220 960 sum29 E
+P inputs=2
+BLOCK 776 sum 6400 1140 sum30 E
+P inputs=2
+BLOCK 777 rshift 6220 1080 rshift48 W
+P value=17
+BLOCK 778 sub 5960 1140 sub25 E
+P src=blocks/mux4.dsg
+BLOCK 779 delay 5960 740 delay32 E
+P delay=0
+BLOCK 780 lshift 6160 1180 lshift16 E
+P value=7
+BLOCK 781 delay 6720 1140 delay33 E
+P delay=1
+BLOCK 782 rshift 6560 1140 rshift49 E
+P value=7
+BLOCK 783 multiplier 7280 1020 multiplier31 S
+BLOCK 784 multiplier 7020 1020 multiplier32 S
+BLOCK 785 rshift 6920 880 rshift50 N
+P value=17
+BLOCK 786 gain 7180 880 gain17 W
+P value=-1
+BLOCK 787 sum 7180 960 sum31 E
+P inputs=2
+BLOCK 788 sum 7360 1140 sum32 E
+P inputs=2
+BLOCK 789 rshift 7180 1080 rshift51 W
+P value=17
+BLOCK 790 sub 6920 1140 sub26 E
+P src=blocks/mux4.dsg
+BLOCK 791 delay 6920 740 delay34 E
+P delay=0
+BLOCK 792 lshift 7120 1180 lshift17 E
+P value=7
+BLOCK 793 delay 7680 1140 delay35 E
+P delay=1
+BLOCK 794 rshift 7520 1140 rshift52 E
+P value=7
+BLOCK 796 delay 240 640 delay8 W
+P delay=0
+BLOCK 835 multiplier 560 1780 multiplier35 S
+BLOCK 836 multiplier 300 1780 multiplier36 S
+BLOCK 837 rshift 220 1640 rshift53 N
+P value=17
+BLOCK 838 gain 460 1640 gain18 W
+P value=-1
+BLOCK 839 sum 460 1720 sum34 E
+P inputs=2
+BLOCK 840 sum 640 1900 sum36 E
+P inputs=2
+BLOCK 841 rshift 460 1840 rshift54 W
+P value=17
+BLOCK 842 sub 200 1900 sub34 E
+P src=blocks/mux4.dsg
+BLOCK 843 delay -20 1500 delay13 E
+P delay=0
+BLOCK 844 lshift 400 1940 lshift18 E
+P value=7
+BLOCK 845 delay 960 1900 delay18 E
+P delay=1
+BLOCK 846 rshift 800 1900 rshift55 E
+P value=7
+BLOCK 847 multiplier 1520 1780 multiplier37 S
+BLOCK 848 multiplier 1260 1780 multiplier38 S
+BLOCK 849 rshift 1160 1640 rshift56 N
+P value=17
+BLOCK 850 gain 1420 1640 gain19 W
+P value=-1
+BLOCK 851 sum 1420 1720 sum37 E
+P inputs=2
+BLOCK 852 sum 1600 1900 sum38 E
+P inputs=2
+BLOCK 853 rshift 1420 1840 rshift57 W
+P value=17
+BLOCK 854 sub 1160 1900 sub35 E
+P src=blocks/mux4.dsg
+BLOCK 855 delay 1160 1500 delay36 E
+P delay=0
+BLOCK 856 lshift 1360 1940 lshift19 E
+P value=7
+BLOCK 857 delay 1920 1900 delay37 E
+P delay=1
+BLOCK 858 rshift 1760 1900 rshift58 E
+P value=7
+BLOCK 860 multiplier 2480 1780 multiplier39 S
+BLOCK 861 multiplier 2220 1780 multiplier40 S
+BLOCK 862 rshift 2120 1640 rshift59 N
+P value=17
+BLOCK 863 gain 2380 1640 gain20 W
+P value=-1
+BLOCK 864 sum 2380 1720 sum39 E
+P inputs=2
+BLOCK 865 sum 2560 1900 sum40 E
+P inputs=2
+BLOCK 866 rshift 2380 1840 rshift60 W
+P value=17
+BLOCK 867 sub 2120 1900 sub37 E
+P src=blocks/mux4.dsg
+BLOCK 868 delay 2120 1500 delay38 E
+P delay=0
+BLOCK 869 lshift 2320 1940 lshift20 E
+P value=7
+BLOCK 870 delay 2880 1900 delay39 E
+P delay=1
+BLOCK 871 rshift 2720 1900 rshift61 E
+P value=7
+BLOCK 872 multiplier 3440 1780 multiplier41 S
+BLOCK 873 multiplier 3180 1780 multiplier42 S
+BLOCK 874 rshift 3080 1640 rshift62 N
+P value=17
+BLOCK 875 gain 3340 1640 gain21 W
+P value=-1
+BLOCK 876 sum 3340 1720 sum41 E
+P inputs=2
+BLOCK 877 sum 3520 1900 sum42 E
+P inputs=2
+BLOCK 878 rshift 3340 1840 rshift63 W
+P value=17
+BLOCK 879 sub 3080 1900 sub38 E
+P src=blocks/mux4.dsg
+BLOCK 880 delay 3080 1500 delay40 E
+P delay=0
+BLOCK 881 lshift 3280 1940 lshift21 E
+P value=7
+BLOCK 882 delay 3840 1900 delay41 E
+P delay=1
+BLOCK 883 rshift 3680 1900 rshift64 E
+P value=7
+BLOCK 884 multiplier 4400 1780 multiplier43 S
+BLOCK 885 multiplier 4140 1780 multiplier44 S
+BLOCK 886 rshift 4040 1640 rshift65 N
+P value=17
+BLOCK 887 gain 4300 1640 gain22 W
+P value=-1
+BLOCK 888 sum 4300 1720 sum43 E
+P inputs=2
+BLOCK 889 sum 4480 1900 sum44 E
+P inputs=2
+BLOCK 890 rshift 4300 1840 rshift66 W
+P value=17
+BLOCK 891 sub 4040 1900 sub39 E
+P src=blocks/mux4.dsg
+BLOCK 892 delay 4040 1500 delay42 E
+P delay=0
+BLOCK 893 lshift 4240 1940 lshift22 E
+P value=7
+BLOCK 894 delay 4800 1900 delay43 E
+P delay=1
+BLOCK 895 rshift 4640 1900 rshift67 E
+P value=7
+BLOCK 896 multiplier 5360 1780 multiplier45 S
+BLOCK 897 multiplier 5100 1780 multiplier46 S
+BLOCK 898 rshift 5000 1640 rshift68 N
+P value=17
+BLOCK 899 gain 5260 1640 gain23 W
+P value=-1
+BLOCK 900 sum 5260 1720 sum45 E
+P inputs=2
+BLOCK 901 sum 5440 1900 sum46 E
+P inputs=2
+BLOCK 902 rshift 5260 1840 rshift69 W
+P value=17
+BLOCK 903 sub 5000 1900 sub40 E
+P src=blocks/mux4.dsg
+BLOCK 904 delay 5000 1500 delay45 E
+P delay=0
+BLOCK 905 lshift 5200 1940 lshift23 E
+P value=7
+BLOCK 906 delay 5760 1900 delay47 E
+P delay=1
+BLOCK 907 rshift 5600 1900 rshift70 E
+P value=7
+BLOCK 908 multiplier 6320 1780 multiplier47 S
+BLOCK 909 multiplier 6060 1780 multiplier48 S
+BLOCK 910 rshift 5960 1640 rshift71 N
+P value=17
+BLOCK 911 gain 6220 1640 gain24 W
+P value=-1
+BLOCK 912 sum 6220 1720 sum47 E
+P inputs=2
+BLOCK 913 sum 6400 1900 sum48 E
+P inputs=2
+BLOCK 914 rshift 6220 1840 rshift72 W
+P value=17
+BLOCK 915 sub 5960 1900 sub41 E
+P src=blocks/mux4.dsg
+BLOCK 916 delay 5960 1500 delay48 E
+P delay=0
+BLOCK 917 lshift 6160 1940 lshift24 E
+P value=7
+BLOCK 918 delay 6720 1900 delay49 E
+P delay=1
+BLOCK 919 rshift 6560 1900 rshift73 E
+P value=7
+BLOCK 920 multiplier 7280 1780 multiplier49 S
+BLOCK 921 multiplier 7020 1780 multiplier50 S
+BLOCK 922 rshift 6920 1640 rshift74 N
+P value=17
+BLOCK 923 gain 7180 1640 gain25 W
+P value=-1
+BLOCK 924 sum 7180 1720 sum49 E
+P inputs=2
+BLOCK 925 sum 7360 1900 sum50 E
+P inputs=2
+BLOCK 926 rshift 7180 1840 rshift75 W
+P value=17
+BLOCK 927 sub 6920 1900 sub42 E
+P src=blocks/mux4.dsg
+BLOCK 928 delay 6920 1500 delay50 E
+P delay=0
+BLOCK 929 lshift 7120 1940 lshift25 E
+P value=7
+BLOCK 930 delay 7680 1900 delay51 E
+P delay=1
+BLOCK 931 rshift 7520 1900 rshift76 E
+P value=7
+BLOCK 933 delay 240 1400 delay52 W
+P delay=0
+BLOCK 972 multiplier 560 2540 multiplier51 S
+BLOCK 973 multiplier 300 2540 multiplier52 S
+BLOCK 974 rshift 220 2400 rshift77 N
+P value=17
+BLOCK 975 gain 460 2400 gain26 W
+P value=-1
+BLOCK 976 sum 460 2480 sum51 E
+P inputs=2
+BLOCK 977 sum 640 2660 sum52 E
+P inputs=2
+BLOCK 978 rshift 460 2600 rshift78 W
+P value=17
+BLOCK 979 sub 200 2660 sub50 E
+P src=blocks/mux4.dsg
+BLOCK 980 delay -20 2260 delay53 E
+P delay=0
+BLOCK 981 lshift 400 2700 lshift26 E
+P value=7
+BLOCK 982 delay 960 2660 delay54 E
+P delay=1
+BLOCK 983 rshift 800 2660 rshift79 E
+P value=7
+BLOCK 984 multiplier 1520 2540 multiplier53 S
+BLOCK 985 multiplier 1260 2540 multiplier54 S
+BLOCK 986 rshift 1160 2400 rshift80 N
+P value=17
+BLOCK 987 gain 1420 2400 gain27 W
+P value=-1
+BLOCK 988 sum 1420 2480 sum53 E
+P inputs=2
+BLOCK 989 sum 1600 2660 sum54 E
+P inputs=2
+BLOCK 990 rshift 1420 2600 rshift81 W
+P value=17
+BLOCK 991 sub 1160 2660 sub51 E
+P src=blocks/mux4.dsg
+BLOCK 992 delay 1160 2260 delay55 E
+P delay=0
+BLOCK 993 lshift 1360 2700 lshift27 E
+P value=7
+BLOCK 994 delay 1920 2660 delay56 E
+P delay=1
+BLOCK 995 rshift 1760 2660 rshift82 E
+P value=7
+BLOCK 997 multiplier 2480 2540 multiplier55 S
+BLOCK 998 multiplier 2220 2540 multiplier56 S
+BLOCK 999 rshift 2120 2400 rshift83 N
+P value=17
+BLOCK 1000 gain 2380 2400 gain28 W
+P value=-1
+BLOCK 1001 sum 2380 2480 sum55 E
+P inputs=2
+BLOCK 1002 sum 2560 2660 sum56 E
+P inputs=2
+BLOCK 1003 rshift 2380 2600 rshift84 W
+P value=17
+BLOCK 1004 sub 2120 2660 sub53 E
+P src=blocks/mux4.dsg
+BLOCK 1005 delay 2120 2260 delay57 E
+P delay=0
+BLOCK 1006 lshift 2320 2700 lshift28 E
+P value=7
+BLOCK 1007 delay 2880 2660 delay58 E
+P delay=1
+BLOCK 1008 rshift 2720 2660 rshift85 E
+P value=7
+BLOCK 1009 multiplier 3440 2540 multiplier57 S
+BLOCK 1010 multiplier 3180 2540 multiplier58 S
+BLOCK 1011 rshift 3080 2400 rshift86 N
+P value=17
+BLOCK 1012 gain 3340 2400 gain29 W
+P value=-1
+BLOCK 1013 sum 3340 2480 sum57 E
+P inputs=2
+BLOCK 1014 sum 3520 2660 sum58 E
+P inputs=2
+BLOCK 1015 rshift 3340 2600 rshift87 W
+P value=17
+BLOCK 1016 sub 3080 2660 sub54 E
+P src=blocks/mux4.dsg
+BLOCK 1017 delay 3080 2260 delay59 E
+P delay=0
+BLOCK 1018 lshift 3280 2700 lshift29 E
+P value=7
+BLOCK 1019 delay 3840 2660 delay60 E
+P delay=1
+BLOCK 1020 rshift 3680 2660 rshift88 E
+P value=7
+BLOCK 1021 multiplier 4400 2540 multiplier59 S
+BLOCK 1022 multiplier 4140 2540 multiplier60 S
+BLOCK 1023 rshift 4040 2400 rshift89 N
+P value=17
+BLOCK 1024 gain 4300 2400 gain30 W
+P value=-1
+BLOCK 1025 sum 4300 2480 sum59 E
+P inputs=2
+BLOCK 1026 sum 4480 2660 sum60 E
+P inputs=2
+BLOCK 1027 rshift 4300 2600 rshift90 W
+P value=17
+BLOCK 1028 sub 4040 2660 sub55 E
+P src=blocks/mux4.dsg
+BLOCK 1029 delay 4040 2260 delay61 E
+P delay=0
+BLOCK 1030 lshift 4240 2700 lshift30 E
+P value=7
+BLOCK 1031 delay 4800 2660 delay62 E
+P delay=1
+BLOCK 1032 rshift 4640 2660 rshift91 E
+P value=7
+BLOCK 1033 multiplier 5360 2540 multiplier61 S
+BLOCK 1034 multiplier 5100 2540 multiplier62 S
+BLOCK 1035 rshift 5000 2400 rshift92 N
+P value=17
+BLOCK 1036 gain 5260 2400 gain31 W
+P value=-1
+BLOCK 1037 sum 5260 2480 sum61 E
+P inputs=2
+BLOCK 1038 sum 5440 2660 sum62 E
+P inputs=2
+BLOCK 1039 rshift 5260 2600 rshift93 W
+P value=17
+BLOCK 1040 sub 5000 2660 sub56 E
+P src=blocks/mux4.dsg
+BLOCK 1041 delay 5000 2260 delay63 E
+P delay=0
+BLOCK 1042 lshift 5200 2700 lshift31 E
+P value=7
+BLOCK 1043 delay 5760 2660 delay64 E
+P delay=1
+BLOCK 1044 rshift 5600 2660 rshift94 E
+P value=7
+BLOCK 1045 multiplier 6320 2540 multiplier63 S
+BLOCK 1046 multiplier 6060 2540 multiplier64 S
+BLOCK 1047 rshift 5960 2400 rshift95 N
+P value=17
+BLOCK 1048 gain 6220 2400 gain32 W
+P value=-1
+BLOCK 1049 sum 6220 2480 sum63 E
+P inputs=2
+BLOCK 1050 sum 6400 2660 sum64 E
+P inputs=2
+BLOCK 1051 rshift 6220 2600 rshift96 W
+P value=17
+BLOCK 1052 sub 5960 2660 sub57 E
+P src=blocks/mux4.dsg
+BLOCK 1053 delay 5960 2260 delay65 E
+P delay=0
+BLOCK 1054 lshift 6160 2700 lshift32 E
+P value=7
+BLOCK 1055 delay 6720 2660 delay66 E
+P delay=1
+BLOCK 1056 rshift 6560 2660 rshift97 E
+P value=7
+BLOCK 1057 multiplier 7280 2540 multiplier65 S
+BLOCK 1058 multiplier 7020 2540 multiplier66 S
+BLOCK 1059 rshift 6920 2400 rshift98 N
+P value=17
+BLOCK 1060 gain 7180 2400 gain33 W
+P value=-1
+BLOCK 1061 sum 7180 2480 sum65 E
+P inputs=2
+BLOCK 1062 sum 7360 2660 sum66 E
+P inputs=2
+BLOCK 1063 rshift 7180 2600 rshift99 W
+P value=17
+BLOCK 1064 sub 6920 2660 sub58 E
+P src=blocks/mux4.dsg
+BLOCK 1065 delay 6920 2260 delay67 E
+P delay=0
+BLOCK 1066 lshift 7120 2700 lshift33 E
+P value=7
+BLOCK 1067 delay 7680 2660 delay68 E
+P delay=1
+BLOCK 1068 rshift 7520 2660 rshift100 E
+P value=7
+BLOCK 1070 delay 240 2160 delay69 W
+P delay=0
+BLOCK 1071 constant -320 380 constant5 E
 P value=8
-BLOCK 174 rshift 440 320 rshift2 S
-P value=16
-BLOCK 175 rshift 860 320 rshift3 S
-P value=16
-BLOCK 176 rshift 1300 320 rshift4 S
-P value=16
-BLOCK 177 rshift 1720 320 rshift5 S
-P value=16
-BLOCK 178 rshift 440 1080 rshift6 S
-P value=16
-BLOCK 179 rshift 860 1080 rshift7 S
-P value=16
-BLOCK 180 rshift 1300 1080 rshift8 S
-P value=16
-BLOCK 181 rshift 1720 1080 rshift9 S
-P value=16
-BLOCK 182 rshift 440 1820 rshift10 S
-P value=16
-BLOCK 183 rshift 860 1820 rshift11 S
-P value=16
-BLOCK 184 rshift 1300 1820 rshift12 S
-P value=16
-BLOCK 185 rshift 1720 1820 rshift13 S
-P value=16
-BLOCK 186 rshift 440 2580 rshift14 S
-P value=16
-BLOCK 187 rshift 860 2580 rshift15 S
-P value=16
-BLOCK 188 rshift 1300 2580 rshift16 S
-P value=16
-BLOCK 189 rshift 1720 2580 rshift17 S
-P value=16
-BLOCK 190 constant 2040 100 constant19 E
-P value=-20773
-BLOCK 191 sub 2220 140 sub31 E
-P src=blocks/mux4.dsg
-BLOCK 192 multiplier 2320 240 multiplier17 S
-BLOCK 193 sum 2320 400 sum17 S
-P inputs=2
-BLOCK 194 sub 2220 320 sub32 E
-P src=blocks/mux4.dsg
-BLOCK 196 delay 2420 480 delay24 E
-P delay=1
-BLOCK 197 delay 2840 480 delay25 E
-P delay=1
-BLOCK 198 sum 2740 400 sum18 S
-P inputs=2
-BLOCK 199 multiplier 2740 240 multiplier18 S
-BLOCK 200 constant 2460 100 constant53 E
-P value=11449
-BLOCK 201 sub 2640 140 sub33 E
-P src=blocks/mux4.dsg
-BLOCK 202 sub 2640 320 sub34 E
-P src=blocks/mux4.dsg
-BLOCK 203 constant 2460 140 constant69 E
-P value=-8833
-BLOCK 204 constant 2460 180 constant70 E
-P value=-20972
-BLOCK 205 constant 2460 220 constant71 E
-P value=-24335
-BLOCK 206 constant 2040 140 constant72 E
-P value=-13363
-BLOCK 207 constant 2040 180 constant73 E
-P value=-5198
-BLOCK 208 constant 2040 220 constant74 E
-P value=1455
-BLOCK 209 delay 1840 0 delay26 E
-P delay=0
-BLOCK 210 constant 2900 100 constant75 E
-P value=58141
-BLOCK 211 sub 3080 140 sub35 E
-P src=blocks/mux4.dsg
-BLOCK 212 multiplier 3180 240 multiplier19 S
-BLOCK 213 sum 3180 400 sum19 S
-P inputs=2
-BLOCK 214 sub 3080 320 sub36 E
-P src=blocks/mux4.dsg
-BLOCK 215 delay 3280 480 delay27 E
-P delay=1
-BLOCK 216 delay 3700 480 delay28 E
-P delay=1
-BLOCK 217 sum 3600 400 sum20 S
-P inputs=2
-BLOCK 218 multiplier 3600 240 multiplier20 S
-BLOCK 219 constant 3320 100 constant76 E
-P value=-138349
-BLOCK 220 sub 3500 140 sub37 E
-P src=blocks/mux4.dsg
-BLOCK 221 sub 3500 320 sub38 E
-P src=blocks/mux4.dsg
-BLOCK 222 constant 3320 140 constant77 E
-P value=-87718
-BLOCK 223 constant 3320 180 constant78 E
-P value=-26985
-BLOCK 224 constant 3320 220 constant79 E
-P value=25493
-BLOCK 225 constant 2900 140 constant80 E
-P value=67615
-BLOCK 226 constant 2900 180 constant81 E
-P value=57597
-BLOCK 227 constant 2900 220 constant82 E
-P value=35948
-BLOCK 228 constant 2040 860 constant83 E
-P value=735535
-BLOCK 229 sub 2220 900 sub39 E
-P src=blocks/mux4.dsg
-BLOCK 230 multiplier 2320 1000 multiplier21 S
-BLOCK 231 sum 2320 1160 sum21 S
-P inputs=2
-BLOCK 232 sub 2220 1080 sub40 E
-P src=blocks/mux4.dsg
-BLOCK 233 delay 2420 1240 delay29 E
-P delay=1
-BLOCK 234 delay 2840 1240 delay30 E
-P delay=1
-BLOCK 235 sum 2740 1160 sum22 S
-P inputs=2
-BLOCK 236 multiplier 2740 1000 multiplier22 S
-BLOCK 237 constant 2460 860 constant84 E
-P value=-2400774
-BLOCK 238 sub 2640 900 sub41 E
-P src=blocks/mux4.dsg
-BLOCK 239 sub 2640 1080 sub42 E
-P src=blocks/mux4.dsg
-BLOCK 240 constant 2460 900 constant85 E
-P value=-1864683
-BLOCK 241 constant 2460 940 constant86 E
-P value=-969204
-BLOCK 242 constant 2460 980 constant87 E
-P value=-18167
-BLOCK 243 constant 2040 900 constant88 E
-P value=1139740
-BLOCK 244 constant 2040 940 constant89 E
-P value=1160962
-BLOCK 245 constant 2040 980 constant90 E
-P value=870373
-BLOCK 246 delay 1860 740 delay31 E
-P delay=0
-BLOCK 247 constant 2900 860 constant91 E
-P value=2883899
-BLOCK 248 sub 3080 900 sub43 E
-P src=blocks/mux4.dsg
-BLOCK 249 multiplier 3180 1000 multiplier23 S
-BLOCK 250 sum 3180 1160 sum23 S
-P inputs=2
-BLOCK 251 sub 3080 1080 sub44 E
-P src=blocks/mux4.dsg
-BLOCK 252 delay 3280 1240 delay32 E
-P delay=1
-BLOCK 253 delay 3700 1240 delay33 E
-P delay=1
-BLOCK 254 sum 3600 1160 sum24 S
-P inputs=2
-BLOCK 255 multiplier 3600 1000 multiplier24 S
-BLOCK 256 constant 3320 860 constant92 E
-P value=11720824
-BLOCK 257 sub 3500 900 sub45 E
-P src=blocks/mux4.dsg
-BLOCK 258 sub 3500 1080 sub46 E
-P src=blocks/mux4.dsg
-BLOCK 259 constant 3320 900 constant93 E
-P value=10542874
-BLOCK 260 constant 3320 940 constant94 E
-P value=8405517
-BLOCK 261 constant 3320 980 constant95 E
-P value=5696083
-BLOCK 262 constant 2900 900 constant96 E
-P value=418367
-BLOCK 263 constant 2900 940 constant97 E
-P value=-1362975
-BLOCK 264 constant 2900 980 constant98 E
-P value=-2294873
-BLOCK 265 constant 2040 1600 constant99 E
-P value=-621091
-BLOCK 266 sub 2220 1640 sub47 E
-P src=blocks/mux4.dsg
-BLOCK 267 multiplier 2320 1740 multiplier25 S
-BLOCK 268 sum 2320 1900 sum25 S
-P inputs=2
-BLOCK 269 sub 2220 1820 sub48 E
-P src=blocks/mux4.dsg
-BLOCK 270 delay 2420 1980 delay34 E
-P delay=1
-BLOCK 271 delay 2840 1980 delay35 E
-P delay=1
-BLOCK 272 sum 2740 1900 sum26 S
-P inputs=2
-BLOCK 273 multiplier 2740 1740 multiplier26 S
-BLOCK 274 constant 2460 1600 constant100 E
-P value=77195
-BLOCK 275 sub 2640 1640 sub49 E
-P src=blocks/mux4.dsg
-BLOCK 276 sub 2640 1820 sub50 E
-P src=blocks/mux4.dsg
-BLOCK 277 constant 2460 1640 constant101 E
-P value=-170119
-BLOCK 278 constant 2460 1680 constant102 E
-P value=-423367
-BLOCK 279 constant 2460 1720 constant103 E
-P value=-599576
-BLOCK 280 constant 2040 1640 constant104 E
-P value=-442892
-BLOCK 281 constant 2040 1680 constant105 E
-P value=-75376
-BLOCK 282 constant 2040 1720 constant106 E
-P value=406020
-BLOCK 283 delay 1860 1480 delay36 E
-P delay=0
-BLOCK 284 constant 2900 1600 constant107 E
-P value=198837
-BLOCK 285 sub 3080 1640 sub51 E
-P src=blocks/mux4.dsg
-BLOCK 286 multiplier 3180 1740 multiplier27 S
-BLOCK 287 sum 3180 1900 sum27 S
-P inputs=2
-BLOCK 288 sub 3080 1820 sub52 E
-P src=blocks/mux4.dsg
-BLOCK 289 delay 3280 1980 delay37 E
-P delay=1
-BLOCK 290 delay 3700 1980 delay38 E
-P delay=1
-BLOCK 291 sum 3600 1900 sum28 S
-P inputs=2
-BLOCK 292 multiplier 3600 1740 multiplier28 S
-BLOCK 293 constant 3320 1600 constant108 E
-P value=-158168
-BLOCK 294 sub 3500 1640 sub53 E
-P src=blocks/mux4.dsg
-BLOCK 295 sub 3500 1820 sub54 E
-P src=blocks/mux4.dsg
-BLOCK 296 constant 3320 1640 constant109 E
-P value=-130806
-BLOCK 297 constant 3320 1680 constant110 E
-P value=-51406
-BLOCK 298 constant 3320 1720 constant111 E
-P value=68205
-BLOCK 299 constant 2900 1640 constant112 E
-P value=299245
-BLOCK 300 constant 2900 1680 constant113 E
-P value=327189
-BLOCK 301 constant 2900 1720 constant114 E
-P value=253824
-BLOCK 302 constant 2040 2360 constant115 E
-P value=4415
-BLOCK 303 sub 2220 2400 sub55 E
-P src=blocks/mux4.dsg
-BLOCK 304 multiplier 2320 2500 multiplier29 S
-BLOCK 305 sum 2320 2660 sum29 S
-P inputs=2
-BLOCK 306 sub 2220 2580 sub56 E
-P src=blocks/mux4.dsg
-BLOCK 307 delay 2420 2740 delay39 E
-P delay=1
-BLOCK 308 delay 2840 2740 delay40 E
-P delay=1
-BLOCK 309 sum 2740 2660 sum30 S
-P inputs=2
-BLOCK 310 multiplier 2740 2500 multiplier30 S
-BLOCK 311 constant 2460 2360 constant116 E
-P value=-858
-BLOCK 312 sub 2640 2400 sub57 E
-P src=blocks/mux4.dsg
-BLOCK 313 sub 2640 2580 sub58 E
-P src=blocks/mux4.dsg
-BLOCK 314 constant 2460 2400 constant117 E
-P value=-349
-BLOCK 315 constant 2460 2440 constant118 E
-P value=741
-BLOCK 316 constant 2460 2480 constant119 E
-P value=2413
-BLOCK 317 constant 2040 2400 constant120 E
-P value=6173
-BLOCK 318 constant 2040 2440 constant121 E
-P value=6838
-BLOCK 319 constant 2040 2480 constant122 E
-P value=5483
-BLOCK 320 delay 1860 2240 delay41 E
-P delay=0
-BLOCK 321 constant 2900 2360 constant123 E
-P value=-314
-BLOCK 322 sub 3080 2400 sub59 E
-P src=blocks/mux4.dsg
-BLOCK 323 multiplier 3180 2500 multiplier31 S
-BLOCK 324 sum 3180 2660 sum31 S
-P inputs=2
-BLOCK 325 sub 3080 2580 sub60 E
-P src=blocks/mux4.dsg
-BLOCK 326 delay 3280 2740 delay42 E
-P delay=1
-BLOCK 327 delay 3700 2740 delay43 E
-P delay=1
-BLOCK 328 sum 3600 2660 sum32 S
-P inputs=2
-BLOCK 329 multiplier 3600 2500 multiplier32 S
-BLOCK 330 constant 3320 2360 constant124 E
-P value=-5
-BLOCK 331 sub 3500 2400 sub61 E
-P src=blocks/mux4.dsg
-BLOCK 332 sub 3500 2580 sub62 E
-P src=blocks/mux4.dsg
-BLOCK 333 constant 3320 2400 constant125 E
-P value=-21
-BLOCK 334 constant 3320 2440 constant126 E
-P value=-66
-BLOCK 335 constant 3320 2480 constant127 E
-P value=-157
-BLOCK 336 constant 2900 2400 constant128 E
-P value=-534
-BLOCK 337 constant 2900 2440 constant129 E
-P value=-775
-BLOCK 338 constant 2900 2480 constant130 E
-P value=-936
-BLOCK 342 rshift 2320 320 rshift18 S
-P value=16
-BLOCK 343 rshift 2740 320 rshift19 S
-P value=16
-BLOCK 344 rshift 3180 320 rshift20 S
-P value=16
-BLOCK 345 rshift 3600 320 rshift21 S
-P value=16
-BLOCK 346 rshift 2320 1080 rshift22 S
-P value=16
-BLOCK 347 rshift 2740 1080 rshift23 S
-P value=16
-BLOCK 348 rshift 3180 1080 rshift24 S
-P value=16
-BLOCK 349 rshift 3600 1080 rshift25 S
-P value=16
-BLOCK 350 rshift 2320 1820 rshift26 S
-P value=16
-BLOCK 351 rshift 2740 1820 rshift27 S
-P value=16
-BLOCK 352 rshift 3180 1820 rshift28 S
-P value=16
-BLOCK 353 rshift 3600 1820 rshift29 S
-P value=16
-BLOCK 354 rshift 2320 2580 rshift30 S
-P value=16
-BLOCK 355 rshift 2740 2580 rshift31 S
-P value=16
-BLOCK 356 rshift 3180 2580 rshift32 S
-P value=16
-BLOCK 357 rshift 3600 2580 rshift33 S
-P value=16
-WIRE 1 2
-WIRE 7 6
-WIRE 6 5 w=B
-WIRE 5 8 w=B
-WIRE 8 6 0 1 w=B
-WIRE 8 6 0 2 w=B
-WIRE 8 6 0 3 w=B
-WIRE 16 17
-WIRE 17 15 w=30
-WIRE 14 10 w=B
-WIRE 8 18 w=B
-WIRE 18 14 w=B
-WIRE 10 18 0 3 w=B
-WIRE 10 18 0 2 w=B
-WIRE 10 18 0 1 w=B
-WIRE 19 17 0 1
-WIRE 20 17 0 2
-WIRE 21 17 0 3
-WIRE 22 2 0 1
-WIRE 23 2 0 2
-WIRE 24 2 0 3
-WIRE 30 15 w=24
-WIRE 31 36 w=32
-WIRE 2 3 w=30
-WIRE 35 30 w=24
-WIRE 30 3 w=24
-WIRE 3 174 w=52
-WIRE 174 5 w=B
-WIRE 15 175 w=52
-WIRE 175 14 w=B
-WIRE 37 38
-WIRE 41 40 w=B
-WIRE 40 43 w=B
-WIRE 43 41 0 1 w=B
-WIRE 43 41 0 2 w=B
-WIRE 43 41 0 3 w=B
-WIRE 47 48
-WIRE 48 46 w=30
-WIRE 45 44 w=B
-WIRE 43 49 w=B
-WIRE 49 45 w=B
-WIRE 44 49 0 3 w=B
-WIRE 44 49 0 2 w=B
-WIRE 44 49 0 1 w=B
-WIRE 50 48 0 1
-WIRE 51 48 0 2
-WIRE 52 48 0 3
-WIRE 53 38 0 1
-WIRE 54 38 0 2
-WIRE 55 38 0 3
-WIRE 38 39 w=30
-WIRE 39 176 w=52
-WIRE 176 40 w=B
-WIRE 46 177 w=52
-WIRE 177 45 w=B
-WIRE 30 39 w=24
-WIRE 30 46 w=24
-WIRE 10 41 w=B
-WIRE 56 57
-WIRE 60 59 w=B
-WIRE 59 62 w=B
-WIRE 62 60 0 1 w=B
-WIRE 62 60 0 2 w=B
-WIRE 62 60 0 3 w=B
-WIRE 66 67
-WIRE 67 65 w=30
-WIRE 64 63 w=B
-WIRE 62 68 w=B
-WIRE 68 64 w=B
-WIRE 63 68 0 3 w=B
-WIRE 63 68 0 2 w=B
-WIRE 63 68 0 1 w=B
-WIRE 69 67 0 1
-WIRE 70 67 0 2
-WIRE 71 67 0 3
-WIRE 72 57 0 1
-WIRE 73 57 0 2
-WIRE 74 57 0 3
-WIRE 75 65 w=24
-WIRE 57 58 w=30
-WIRE 75 58 w=24
-WIRE 58 178 w=52
-WIRE 178 59 w=B
-WIRE 65 179 w=52
-WIRE 179 64 w=B
-WIRE 76 77
-WIRE 80 79 w=B
-WIRE 79 81 w=B
-WIRE 81 80 0 1 w=B
-WIRE 81 80 0 2 w=B
-WIRE 81 80 0 3 w=B
-WIRE 85 86
-WIRE 86 84 w=30
-WIRE 83 82 w=B
-WIRE 81 87 w=B
-WIRE 87 83 w=B
-WIRE 82 87 0 3 w=B
-WIRE 82 87 0 2 w=B
-WIRE 82 87 0 1 w=B
-WIRE 88 86 0 1
-WIRE 89 86 0 2
-WIRE 90 86 0 3
-WIRE 91 77 0 1
-WIRE 92 77 0 2
-WIRE 93 77 0 3
-WIRE 77 78 w=30
-WIRE 78 180 w=52
-WIRE 180 79 w=B
-WIRE 84 181 w=52
-WIRE 181 83 w=B
-WIRE 75 78 w=24
-WIRE 75 84 w=24
-WIRE 63 80 w=B
-WIRE 94 95
-WIRE 98 97 w=B
-WIRE 97 100 w=B
-WIRE 100 98 0 1 w=B
-WIRE 100 98 0 2 w=B
-WIRE 100 98 0 3 w=B
-WIRE 104 105
-WIRE 105 103 w=30
-WIRE 102 101 w=B
-WIRE 100 106 w=B
-WIRE 106 102 w=B
-WIRE 101 106 0 3 w=B
-WIRE 101 106 0 2 w=B
-WIRE 101 106 0 1 w=B
-WIRE 107 105 0 1
-WIRE 108 105 0 2
-WIRE 109 105 0 3
-WIRE 110 95 0 1
-WIRE 111 95 0 2
-WIRE 112 95 0 3
-WIRE 113 103 w=24
-WIRE 95 96 w=30
-WIRE 113 96 w=24
-WIRE 96 182 w=52
-WIRE 182 97 w=B
-WIRE 103 183 w=52
-WIRE 183 102 w=B
-WIRE 114 115
-WIRE 118 117 w=B
-WIRE 117 119 w=B
-WIRE 119 118 0 1 w=B
-WIRE 119 118 0 2 w=B
-WIRE 119 118 0 3 w=B
-WIRE 123 124
-WIRE 124 122 w=30
-WIRE 121 120 w=B
-WIRE 119 125 w=B
-WIRE 125 121 w=B
-WIRE 120 125 0 3 w=B
-WIRE 120 125 0 2 w=B
-WIRE 120 125 0 1 w=B
-WIRE 126 124 0 1
-WIRE 127 124 0 2
-WIRE 128 124 0 3
-WIRE 129 115 0 1
-WIRE 130 115 0 2
-WIRE 131 115 0 3
-WIRE 115 116 w=30
-WIRE 116 184 w=52
-WIRE 184 117 w=B
-WIRE 122 185 w=52
-WIRE 185 121 w=B
-WIRE 113 116 w=24
-WIRE 113 122 w=24
-WIRE 101 118 w=B
-WIRE 132 133
-WIRE 136 135 w=B
-WIRE 135 138 w=B
-WIRE 138 136 0 1 w=B
-WIRE 138 136 0 2 w=B
-WIRE 138 136 0 3 w=B
-WIRE 142 143
-WIRE 143 141 w=30
-WIRE 140 139 w=B
-WIRE 138 144 w=B
-WIRE 144 140 w=B
-WIRE 139 144 0 3 w=B
-WIRE 139 144 0 2 w=B
-WIRE 139 144 0 1 w=B
-WIRE 145 143 0 1
-WIRE 146 143 0 2
-WIRE 147 143 0 3
-WIRE 148 133 0 1
-WIRE 149 133 0 2
-WIRE 150 133 0 3
-WIRE 151 141 w=24
-WIRE 133 134 w=30
-WIRE 151 134 w=24
-WIRE 134 186 w=52
-WIRE 186 135 w=B
-WIRE 141 187 w=52
-WIRE 187 140 w=B
-WIRE 152 153
-WIRE 156 155 w=B
-WIRE 155 157 w=B
-WIRE 157 156 0 1 w=B
-WIRE 157 156 0 2 w=B
-WIRE 157 156 0 3 w=B
-WIRE 161 162
-WIRE 162 160 w=30
-WIRE 159 158 w=B
-WIRE 157 163 w=B
-WIRE 163 159 w=B
-WIRE 158 163 0 3 w=B
-WIRE 158 163 0 2 w=B
-WIRE 158 163 0 1 w=B
-WIRE 164 162 0 1
-WIRE 165 162 0 2
-WIRE 166 162 0 3
-WIRE 167 153 0 1
-WIRE 168 153 0 2
-WIRE 169 153 0 3
-WIRE 153 154 w=30
-WIRE 154 188 w=52
-WIRE 188 155 w=B
-WIRE 160 189 w=52
-WIRE 189 159 w=B
-WIRE 151 154 w=24
-WIRE 151 160 w=24
-WIRE 139 156 w=B
-WIRE 170 60 w=B
-WIRE 35 75 w=24
-WIRE 35 113 w=24
-WIRE 35 151 w=24
-WIRE 171 98 w=B
-WIRE 172 136 w=B
-WIRE 173 31 w=32
-WIRE 190 191
-WIRE 194 193 w=B
-WIRE 193 196 w=B
-WIRE 196 194 0 1 w=B
-WIRE 196 194 0 2 w=B
-WIRE 196 194 0 3 w=B
-WIRE 200 201
-WIRE 201 199 w=30
-WIRE 198 197 w=B
-WIRE 196 202 w=B
-WIRE 202 198 w=B
-WIRE 197 202 0 3 w=B
-WIRE 197 202 0 2 w=B
-WIRE 197 202 0 1 w=B
-WIRE 203 201 0 1
-WIRE 204 201 0 2
-WIRE 205 201 0 3
-WIRE 206 191 0 1
-WIRE 207 191 0 2
-WIRE 208 191 0 3
-WIRE 209 199 w=24
-WIRE 191 192 w=30
-WIRE 209 192 w=24
-WIRE 192 342 w=52
-WIRE 342 193 w=B
-WIRE 199 343 w=52
-WIRE 343 198 w=B
-WIRE 210 211
-WIRE 214 213 w=B
-WIRE 213 215 w=B
-WIRE 215 214 0 1 w=B
-WIRE 215 214 0 2 w=B
-WIRE 215 214 0 3 w=B
-WIRE 219 220
-WIRE 220 218 w=30
-WIRE 217 216 w=B
-WIRE 215 221 w=B
-WIRE 221 217 w=B
-WIRE 216 221 0 3 w=B
-WIRE 216 221 0 2 w=B
-WIRE 216 221 0 1 w=B
-WIRE 222 220 0 1
-WIRE 223 220 0 2
-WIRE 224 220 0 3
-WIRE 225 211 0 1
-WIRE 226 211 0 2
-WIRE 227 211 0 3
-WIRE 211 212 w=30
-WIRE 212 344 w=52
-WIRE 344 213 w=B
-WIRE 218 345 w=52
-WIRE 345 217 w=B
-WIRE 209 212 w=24
-WIRE 209 218 w=24
-WIRE 197 214 w=B
-WIRE 228 229
-WIRE 232 231 w=B
-WIRE 231 233 w=B
-WIRE 233 232 0 1 w=B
-WIRE 233 232 0 2 w=B
-WIRE 233 232 0 3 w=B
-WIRE 237 238
-WIRE 238 236 w=30
-WIRE 235 234 w=B
-WIRE 233 239 w=B
-WIRE 239 235 w=B
-WIRE 234 239 0 3 w=B
-WIRE 234 239 0 2 w=B
-WIRE 234 239 0 1 w=B
-WIRE 240 238 0 1
-WIRE 241 238 0 2
-WIRE 242 238 0 3
-WIRE 243 229 0 1
-WIRE 244 229 0 2
-WIRE 245 229 0 3
-WIRE 246 236 w=24
-WIRE 229 230 w=30
-WIRE 246 230 w=24
-WIRE 230 346 w=52
-WIRE 346 231 w=B
-WIRE 236 347 w=52
-WIRE 347 235 w=B
-WIRE 247 248
-WIRE 251 250 w=B
-WIRE 250 252 w=B
-WIRE 252 251 0 1 w=B
-WIRE 252 251 0 2 w=B
-WIRE 252 251 0 3 w=B
-WIRE 256 257
-WIRE 257 255 w=30
-WIRE 254 253 w=B
-WIRE 252 258 w=B
-WIRE 258 254 w=B
-WIRE 253 258 0 3 w=B
-WIRE 253 258 0 2 w=B
-WIRE 253 258 0 1 w=B
-WIRE 259 257 0 1
-WIRE 260 257 0 2
-WIRE 261 257 0 3
-WIRE 262 248 0 1
-WIRE 263 248 0 2
-WIRE 264 248 0 3
-WIRE 248 249 w=30
-WIRE 249 348 w=52
-WIRE 348 250 w=B
-WIRE 255 349 w=52
-WIRE 349 254 w=B
-WIRE 246 249 w=24
-WIRE 246 255 w=24
-WIRE 234 251 w=B
-WIRE 265 266
-WIRE 269 268 w=B
-WIRE 268 270 w=B
-WIRE 270 269 0 1 w=B
-WIRE 270 269 0 2 w=B
-WIRE 270 269 0 3 w=B
-WIRE 274 275
-WIRE 275 273 w=30
-WIRE 272 271 w=B
-WIRE 270 276 w=B
-WIRE 276 272 w=B
-WIRE 271 276 0 3 w=B
-WIRE 271 276 0 2 w=B
-WIRE 271 276 0 1 w=B
-WIRE 277 275 0 1
-WIRE 278 275 0 2
-WIRE 279 275 0 3
-WIRE 280 266 0 1
-WIRE 281 266 0 2
-WIRE 282 266 0 3
-WIRE 283 273 w=24
-WIRE 266 267 w=30
-WIRE 283 267 w=24
-WIRE 267 350 w=52
-WIRE 350 268 w=B
-WIRE 273 351 w=52
-WIRE 351 272 w=B
-WIRE 284 285
-WIRE 288 287 w=B
-WIRE 287 289 w=B
-WIRE 289 288 0 1 w=B
-WIRE 289 288 0 2 w=B
-WIRE 289 288 0 3 w=B
-WIRE 293 294
-WIRE 294 292 w=30
-WIRE 291 290 w=B
-WIRE 289 295 w=B
-WIRE 295 291 w=B
-WIRE 290 295 0 3 w=B
-WIRE 290 295 0 2 w=B
-WIRE 290 295 0 1 w=B
-WIRE 296 294 0 1
-WIRE 297 294 0 2
-WIRE 298 294 0 3
-WIRE 299 285 0 1
-WIRE 300 285 0 2
-WIRE 301 285 0 3
-WIRE 285 286 w=30
-WIRE 286 352 w=52
-WIRE 352 287 w=B
-WIRE 292 353 w=52
-WIRE 353 291 w=B
-WIRE 283 286 w=24
-WIRE 283 292 w=24
-WIRE 271 288 w=B
-WIRE 302 303
-WIRE 306 305 w=B
-WIRE 305 307 w=B
-WIRE 307 306 0 1 w=B
-WIRE 307 306 0 2 w=B
-WIRE 307 306 0 3 w=B
-WIRE 311 312
-WIRE 312 310 w=30
-WIRE 309 308 w=B
-WIRE 307 313 w=B
-WIRE 313 309 w=B
-WIRE 308 313 0 3 w=B
-WIRE 308 313 0 2 w=B
-WIRE 308 313 0 1 w=B
-WIRE 314 312 0 1
-WIRE 315 312 0 2
-WIRE 316 312 0 3
-WIRE 317 303 0 1
-WIRE 318 303 0 2
-WIRE 319 303 0 3
-WIRE 320 310 w=24
-WIRE 303 304 w=30
-WIRE 320 304 w=24
-WIRE 304 354 w=52
-WIRE 354 305 w=B
-WIRE 310 355 w=52
-WIRE 355 309 w=B
-WIRE 321 322
-WIRE 325 324 w=B
-WIRE 324 326 w=B
-WIRE 326 325 0 1 w=B
-WIRE 326 325 0 2 w=B
-WIRE 326 325 0 3 w=B
-WIRE 330 331
-WIRE 331 329 w=30
-WIRE 328 327 w=B
-WIRE 326 332 w=B
-WIRE 332 328 w=B
-WIRE 327 332 0 3 w=B
-WIRE 327 332 0 2 w=B
-WIRE 327 332 0 1 w=B
-WIRE 333 331 0 1
-WIRE 334 331 0 2
-WIRE 335 331 0 3
-WIRE 336 322 0 1
-WIRE 337 322 0 2
-WIRE 338 322 0 3
-WIRE 322 323 w=30
-WIRE 323 356 w=52
-WIRE 356 324 w=B
-WIRE 329 357 w=52
-WIRE 357 328 w=B
-WIRE 320 323 w=24
-WIRE 320 329 w=24
-WIRE 308 325 w=B
-WIRE 30 209 w=24
-WIRE 75 246 w=24
-WIRE 113 283 w=24
-WIRE 151 320 w=24
-WIRE 44 194 w=B
-WIRE 216 170 w=B
-WIRE 82 232 w=B
-WIRE 253 171 w=B
-WIRE 120 269 w=B
-WIRE 290 172 w=B
-WIRE 158 306 w=B
-WIRE 327 173 w=B
+BLOCK 1072 lshift 460 60 lshift1 E
+P value=17
+BLOCK 1073 lshift 1420 60 lshift34 E
+P value=17
+BLOCK 1074 lshift 2380 60 lshift35 E
+P value=17
+BLOCK 1075 lshift 3340 60 lshift36 E
+P value=17
+BLOCK 1076 lshift 4300 60 lshift37 E
+P value=17
+BLOCK 1077 lshift 5260 60 lshift38 E
+P value=17
+BLOCK 1078 lshift 6220 60 lshift39 E
+P value=17
+BLOCK 1079 lshift 7180 60 lshift40 E
+P value=17
+BLOCK 1080 lshift 460 800 lshift41 E
+P value=17
+BLOCK 1081 lshift 1420 800 lshift42 E
+P value=17
+BLOCK 1082 lshift 2380 800 lshift43 E
+P value=17
+BLOCK 1083 lshift 3340 800 lshift44 E
+P value=17
+BLOCK 1084 lshift 4300 800 lshift45 E
+P value=17
+BLOCK 1085 lshift 5260 800 lshift46 E
+P value=17
+BLOCK 1086 lshift 6220 800 lshift47 E
+P value=17
+BLOCK 1087 lshift 7180 800 lshift48 E
+P value=17
+BLOCK 1088 lshift 460 1560 lshift49 E
+P value=17
+BLOCK 1089 lshift 1420 1560 lshift50 E
+P value=17
+BLOCK 1090 lshift 2380 1560 lshift51 E
+P value=17
+BLOCK 1091 lshift 3340 1560 lshift52 E
+P value=17
+BLOCK 1092 lshift 4300 1560 lshift53 E
+P value=17
+BLOCK 1093 lshift 5260 1560 lshift54 E
+P value=17
+BLOCK 1094 lshift 6220 1560 lshift55 E
+P value=17
+BLOCK 1095 lshift 7180 1560 lshift56 E
+P value=17
+BLOCK 1096 lshift 460 2320 lshift57 E
+P value=17
+BLOCK 1097 lshift 1420 2320 lshift58 E
+P value=17
+BLOCK 1098 lshift 2380 2320 lshift59 E
+P value=17
+BLOCK 1099 lshift 3340 2320 lshift60 E
+P value=17
+BLOCK 1100 lshift 4300 2320 lshift61 E
+P value=17
+BLOCK 1101 lshift 5260 2320 lshift62 E
+P value=17
+BLOCK 1102 lshift 6220 2320 lshift63 E
+P value=17
+BLOCK 1103 lshift 7180 2320 lshift64 E
+P value=17
+WIRE 31 36 w=B
+WIRE 173 31 w=B
+WIRE 382 383
+WIRE 384 385
+WIRE 386 385 0 1
+WIRE 387 385 0 2
+WIRE 388 385 0 3
+WIRE 389 383 0 1
+WIRE 390 383 0 2
+WIRE 391 383 0 3
+WIRE 392 393
+WIRE 394 395
+WIRE 396 395 0 1
+WIRE 397 395 0 2
+WIRE 398 395 0 3
+WIRE 399 393 0 1
+WIRE 400 393 0 2
+WIRE 401 393 0 3
+WIRE 402 403
+WIRE 408 403 0 1
+WIRE 409 403 0 2
+WIRE 410 403 0 3
+WIRE 416 417
+WIRE 418 419
+WIRE 420 419 0 1
+WIRE 421 419 0 2
+WIRE 422 419 0 3
+WIRE 423 417 0 1
+WIRE 424 417 0 2
+WIRE 425 417 0 3
+WIRE 426 427
+WIRE 428 429
+WIRE 430 429 0 1
+WIRE 431 429 0 2
+WIRE 432 429 0 3
+WIRE 433 427 0 1
+WIRE 434 427 0 2
+WIRE 435 427 0 3
+WIRE 436 437
+WIRE 438 439
+WIRE 440 439 0 1
+WIRE 441 439 0 2
+WIRE 442 439 0 3
+WIRE 443 437 0 1
+WIRE 444 437 0 2
+WIRE 445 437 0 3
+WIRE 446 447
+WIRE 448 449
+WIRE 450 449 0 1
+WIRE 451 449 0 2
+WIRE 452 449 0 3
+WIRE 453 447 0 1
+WIRE 454 447 0 2
+WIRE 455 447 0 3
+WIRE 456 457
+WIRE 458 459
+WIRE 460 459 0 1
+WIRE 461 459 0 2
+WIRE 462 459 0 3
+WIRE 463 457 0 1
+WIRE 464 457 0 2
+WIRE 465 457 0 3
+WIRE 466 467
+WIRE 468 469
+WIRE 470 469 0 1
+WIRE 471 469 0 2
+WIRE 472 469 0 3
+WIRE 473 467 0 1
+WIRE 474 467 0 2
+WIRE 475 467 0 3
+WIRE 476 477
+WIRE 478 479
+WIRE 480 479 0 1
+WIRE 481 479 0 2
+WIRE 482 479 0 3
+WIRE 483 477 0 1
+WIRE 484 477 0 2
+WIRE 485 477 0 3
+WIRE 486 487
+WIRE 488 489
+WIRE 490 489 0 1
+WIRE 491 489 0 2
+WIRE 492 489 0 3
+WIRE 493 487 0 1
+WIRE 494 487 0 2
+WIRE 495 487 0 3
+WIRE 496 497
+WIRE 498 499
+WIRE 500 499 0 1
+WIRE 501 499 0 2
+WIRE 502 499 0 3
+WIRE 503 497 0 1
+WIRE 504 497 0 2
+WIRE 505 497 0 3
+WIRE 506 507
+WIRE 508 509
+WIRE 510 509 0 1
+WIRE 511 509 0 2
+WIRE 512 509 0 3
+WIRE 513 507 0 1
+WIRE 514 507 0 2
+WIRE 515 507 0 3
+WIRE 516 517
+WIRE 518 519
+WIRE 520 519 0 1
+WIRE 521 519 0 2
+WIRE 522 519 0 3
+WIRE 523 517 0 1
+WIRE 524 517 0 2
+WIRE 525 517 0 3
+WIRE 526 527
+WIRE 528 529
+WIRE 530 529 0 1
+WIRE 531 529 0 2
+WIRE 532 529 0 3
+WIRE 533 527 0 1
+WIRE 534 527 0 2
+WIRE 535 527 0 3
+WIRE 538 537
+WIRE 539 537 0 1
+WIRE 540 537 0 2
+WIRE 541 537 0 3
+WIRE 550 543 w=A
+WIRE 544 543 w=18
+WIRE 546 542 w=18
+WIRE 545 546
+WIRE 550 542 w=A
+WIRE 548 547
+WIRE 547 553
+WIRE 553 552 w=B
+WIRE 35 550 w=A
+WIRE 537 544
+WIRE 537 546
+WIRE 562 555 w=A
+WIRE 556 555 w=18
+WIRE 558 554 w=18
+WIRE 557 558
+WIRE 562 554 w=A
+WIRE 560 559
+WIRE 559 565
+WIRE 565 564 w=B
+WIRE 378 566
+WIRE 379 566 0 1
+WIRE 380 566 0 2
+WIRE 381 566 0 3
+WIRE 566 556
+WIRE 566 558
+WIRE 552 561
+WIRE 550 562
+WIRE 575 568 w=A
+WIRE 569 568 w=18
+WIRE 571 567 w=18
+WIRE 570 571
+WIRE 575 567 w=A
+WIRE 573 572
+WIRE 572 578
+WIRE 578 577 w=B
+WIRE 564 574
+WIRE 383 569
+WIRE 383 571
+WIRE 562 575
+WIRE 587 580 w=A
+WIRE 581 580 w=18
+WIRE 583 579 w=18
+WIRE 582 583
+WIRE 587 579 w=A
+WIRE 585 584
+WIRE 584 590
+WIRE 590 589 w=B
+WIRE 577 586
+WIRE 575 587
+WIRE 385 581
+WIRE 385 583
+WIRE 618 611 w=A
+WIRE 612 611 w=18
+WIRE 614 610 w=18
+WIRE 613 614
+WIRE 618 610 w=A
+WIRE 616 615
+WIRE 615 621
+WIRE 621 620 w=B
+WIRE 630 623 w=A
+WIRE 624 623 w=18
+WIRE 626 622 w=18
+WIRE 625 626
+WIRE 630 622 w=A
+WIRE 628 627
+WIRE 627 633
+WIRE 633 632 w=B
+WIRE 620 629
+WIRE 618 630
+WIRE 643 636 w=A
+WIRE 637 636 w=18
+WIRE 639 635 w=18
+WIRE 638 639
+WIRE 643 635 w=A
+WIRE 641 640
+WIRE 640 646
+WIRE 646 645 w=B
+WIRE 632 642
+WIRE 630 643
+WIRE 655 648 w=A
+WIRE 649 648 w=18
+WIRE 651 647 w=18
+WIRE 650 651
+WIRE 655 647 w=A
+WIRE 653 652
+WIRE 652 658
+WIRE 658 657 w=B
+WIRE 645 654
+WIRE 643 655
+WIRE 587 618
+WIRE 589 617
+WIRE 393 612
+WIRE 393 614
+WIRE 395 624
+WIRE 403 637
+WIRE 403 639
+WIRE 404 659
+WIRE 405 659 0 1
+WIRE 406 659 0 2
+WIRE 407 659 0 3
+WIRE 659 649
+WIRE 659 651
+WIRE 706 699 w=A
+WIRE 700 699 w=18
+WIRE 702 698 w=18
+WIRE 701 702
+WIRE 706 698 w=A
+WIRE 704 703
+WIRE 703 709
+WIRE 709 708 w=B
+WIRE 718 711 w=A
+WIRE 712 711 w=18
+WIRE 714 710 w=18
+WIRE 713 714
+WIRE 718 710 w=A
+WIRE 716 715
+WIRE 715 721
+WIRE 721 720 w=B
+WIRE 708 717
+WIRE 706 718
+WIRE 731 724 w=A
+WIRE 725 724 w=18
+WIRE 727 723 w=18
+WIRE 726 727
+WIRE 731 723 w=A
+WIRE 729 728
+WIRE 728 734
+WIRE 734 733 w=B
+WIRE 720 730
+WIRE 718 731
+WIRE 743 736 w=A
+WIRE 737 736 w=18
+WIRE 739 735 w=18
+WIRE 738 739
+WIRE 743 735 w=A
+WIRE 741 740
+WIRE 740 746
+WIRE 746 745 w=B
+WIRE 733 742
+WIRE 731 743
+WIRE 755 748 w=A
+WIRE 749 748 w=18
+WIRE 751 747 w=18
+WIRE 750 751
+WIRE 755 747 w=A
+WIRE 753 752
+WIRE 752 758
+WIRE 758 757 w=B
+WIRE 767 760 w=A
+WIRE 761 760 w=18
+WIRE 763 759 w=18
+WIRE 762 763
+WIRE 767 759 w=A
+WIRE 765 764
+WIRE 764 770
+WIRE 770 769 w=B
+WIRE 757 766
+WIRE 755 767
+WIRE 779 772 w=A
+WIRE 773 772 w=18
+WIRE 775 771 w=18
+WIRE 774 775
+WIRE 779 771 w=A
+WIRE 777 776
+WIRE 776 782
+WIRE 782 781 w=B
+WIRE 769 778
+WIRE 767 779
+WIRE 791 784 w=A
+WIRE 785 784 w=18
+WIRE 787 783 w=18
+WIRE 786 787
+WIRE 791 783 w=A
+WIRE 789 788
+WIRE 788 794
+WIRE 794 793 w=B
+WIRE 781 790
+WIRE 779 791
+WIRE 743 755
+WIRE 745 754
+WIRE 35 706 w=A
+WIRE 657 796
+WIRE 796 705
+WIRE 843 836 w=A
+WIRE 837 836 w=18
+WIRE 839 835 w=18
+WIRE 838 839
+WIRE 843 835 w=A
+WIRE 841 840
+WIRE 840 846
+WIRE 846 845 w=B
+WIRE 855 848 w=A
+WIRE 849 848 w=18
+WIRE 851 847 w=18
+WIRE 850 851
+WIRE 855 847 w=A
+WIRE 853 852
+WIRE 852 858
+WIRE 858 857 w=B
+WIRE 845 854
+WIRE 843 855
+WIRE 868 861 w=A
+WIRE 862 861 w=18
+WIRE 864 860 w=18
+WIRE 863 864
+WIRE 868 860 w=A
+WIRE 866 865
+WIRE 865 871
+WIRE 871 870 w=B
+WIRE 857 867
+WIRE 855 868
+WIRE 880 873 w=A
+WIRE 874 873 w=18
+WIRE 876 872 w=18
+WIRE 875 876
+WIRE 880 872 w=A
+WIRE 878 877
+WIRE 877 883
+WIRE 883 882 w=B
+WIRE 870 879
+WIRE 868 880
+WIRE 892 885 w=A
+WIRE 886 885 w=18
+WIRE 888 884 w=18
+WIRE 887 888
+WIRE 892 884 w=A
+WIRE 890 889
+WIRE 889 895
+WIRE 895 894 w=B
+WIRE 904 897 w=A
+WIRE 898 897 w=18
+WIRE 900 896 w=18
+WIRE 899 900
+WIRE 904 896 w=A
+WIRE 902 901
+WIRE 901 907
+WIRE 907 906 w=B
+WIRE 894 903
+WIRE 892 904
+WIRE 916 909 w=A
+WIRE 910 909 w=18
+WIRE 912 908 w=18
+WIRE 911 912
+WIRE 916 908 w=A
+WIRE 914 913
+WIRE 913 919
+WIRE 919 918 w=B
+WIRE 906 915
+WIRE 904 916
+WIRE 928 921 w=A
+WIRE 922 921 w=18
+WIRE 924 920 w=18
+WIRE 923 924
+WIRE 928 920 w=A
+WIRE 926 925
+WIRE 925 931
+WIRE 931 930 w=B
+WIRE 918 927
+WIRE 916 928
+WIRE 880 892
+WIRE 882 891
+WIRE 933 842
+WIRE 35 843 w=A
+WIRE 793 933
+WIRE 980 973 w=A
+WIRE 974 973 w=18
+WIRE 976 972 w=18
+WIRE 975 976
+WIRE 980 972 w=A
+WIRE 978 977
+WIRE 977 983
+WIRE 983 982 w=B
+WIRE 992 985 w=A
+WIRE 986 985 w=18
+WIRE 988 984 w=18
+WIRE 987 988
+WIRE 992 984 w=A
+WIRE 990 989
+WIRE 989 995
+WIRE 995 994 w=B
+WIRE 982 991
+WIRE 980 992
+WIRE 1005 998 w=A
+WIRE 999 998 w=18
+WIRE 1001 997 w=18
+WIRE 1000 1001
+WIRE 1005 997 w=A
+WIRE 1003 1002
+WIRE 1002 1008
+WIRE 1008 1007 w=B
+WIRE 994 1004
+WIRE 992 1005
+WIRE 1017 1010 w=A
+WIRE 1011 1010 w=18
+WIRE 1013 1009 w=18
+WIRE 1012 1013
+WIRE 1017 1009 w=A
+WIRE 1015 1014
+WIRE 1014 1020
+WIRE 1020 1019 w=B
+WIRE 1007 1016
+WIRE 1005 1017
+WIRE 1029 1022 w=A
+WIRE 1023 1022 w=18
+WIRE 1025 1021 w=18
+WIRE 1024 1025
+WIRE 1029 1021 w=A
+WIRE 1027 1026
+WIRE 1026 1032
+WIRE 1032 1031 w=B
+WIRE 1041 1034 w=A
+WIRE 1035 1034 w=18
+WIRE 1037 1033 w=18
+WIRE 1036 1037
+WIRE 1041 1033 w=A
+WIRE 1039 1038
+WIRE 1038 1044
+WIRE 1044 1043 w=B
+WIRE 1031 1040
+WIRE 1029 1041
+WIRE 1053 1046 w=A
+WIRE 1047 1046 w=18
+WIRE 1049 1045 w=18
+WIRE 1048 1049
+WIRE 1053 1045 w=A
+WIRE 1051 1050
+WIRE 1050 1056
+WIRE 1056 1055 w=B
+WIRE 1043 1052
+WIRE 1041 1053
+WIRE 1065 1058 w=A
+WIRE 1059 1058 w=18
+WIRE 1061 1057 w=18
+WIRE 1060 1061
+WIRE 1065 1057 w=A
+WIRE 1063 1062
+WIRE 1062 1068
+WIRE 1068 1067 w=B
+WIRE 1055 1064
+WIRE 1053 1065
+WIRE 1017 1029
+WIRE 1019 1028
+WIRE 1070 979
+WIRE 35 980 w=A
+WIRE 930 1070
+WIRE 1067 173
+WIRE 417 702
+WIRE 417 700
+WIRE 419 712
+WIRE 419 714
+WIRE 427 725
+WIRE 427 727
+WIRE 429 737
+WIRE 429 739
+WIRE 437 749
+WIRE 437 751
+WIRE 439 761
+WIRE 439 763
+WIRE 447 773
+WIRE 447 775
+WIRE 449 785
+WIRE 449 787
+WIRE 457 837
+WIRE 457 839
+WIRE 459 849
+WIRE 459 851
+WIRE 467 862
+WIRE 467 864
+WIRE 469 874
+WIRE 497 974
+WIRE 497 976
+WIRE 499 986
+WIRE 499 988
+WIRE 507 999
+WIRE 507 1001
+WIRE 509 1011
+WIRE 509 1013
+WIRE 517 1023
+WIRE 517 1025
+WIRE 519 1035
+WIRE 519 1037
+WIRE 527 1047
+WIRE 527 1049
+WIRE 529 1059
+WIRE 477 886
+WIRE 479 898
+WIRE 479 900
+WIRE 469 876
+WIRE 477 888
+WIRE 487 910
+WIRE 487 912
+WIRE 489 922
+WIRE 489 924
+WIRE 529 1061
+WIRE 395 626
+WIRE 1071 549
+WIRE 544 1072
+WIRE 1072 545
+WIRE 549 551
+WIRE 552 549 0 1
+WIRE 552 549 0 2
+WIRE 552 549 0 3
+WIRE 542 548
+WIRE 543 547
+WIRE 551 547
+WIRE 556 1073
+WIRE 1073 557
+WIRE 554 560
+WIRE 555 559
+WIRE 561 563
+WIRE 563 559
+WIRE 564 561 0 1
+WIRE 564 561 0 2
+WIRE 564 561 0 3
+WIRE 569 1074
+WIRE 1074 570
+WIRE 567 573
+WIRE 568 572
+WIRE 574 576
+WIRE 576 572
+WIRE 577 574 0 1
+WIRE 577 574 0 2
+WIRE 577 574 0 3
+WIRE 581 1075
+WIRE 1075 582
+WIRE 579 585
+WIRE 580 584
+WIRE 586 588
+WIRE 588 584
+WIRE 589 586 0 1
+WIRE 589 586 0 2
+WIRE 589 586 0 3
+WIRE 612 1076
+WIRE 1076 613
+WIRE 610 616
+WIRE 611 615
+WIRE 617 619
+WIRE 619 615
+WIRE 620 617 0 1
+WIRE 620 617 0 2
+WIRE 620 617 0 3
+WIRE 624 1077
+WIRE 1077 625
+WIRE 622 628
+WIRE 623 627
+WIRE 629 631
+WIRE 631 627
+WIRE 632 629 0 1
+WIRE 632 629 0 2
+WIRE 632 629 0 3
+WIRE 637 1078
+WIRE 1078 638
+WIRE 635 641
+WIRE 636 640
+WIRE 642 644
+WIRE 644 640
+WIRE 645 642 0 1
+WIRE 645 642 0 2
+WIRE 645 642 0 3
+WIRE 649 1079
+WIRE 1079 650
+WIRE 647 653
+WIRE 648 652
+WIRE 654 656
+WIRE 656 652
+WIRE 657 654 0 1
+WIRE 657 654 0 2
+WIRE 657 654 0 3
+WIRE 700 1080
+WIRE 1080 701
+WIRE 698 704
+WIRE 699 703
+WIRE 705 707
+WIRE 707 703
+WIRE 708 705 0 1
+WIRE 708 705 0 2
+WIRE 708 705 0 3
+WIRE 712 1081
+WIRE 1081 713
+WIRE 710 716
+WIRE 711 715
+WIRE 717 719
+WIRE 719 715
+WIRE 720 717 0 1
+WIRE 720 717 0 2
+WIRE 720 717 0 3
+WIRE 725 1082
+WIRE 1082 726
+WIRE 723 729
+WIRE 724 728
+WIRE 730 732
+WIRE 732 728
+WIRE 733 730 0 1
+WIRE 733 730 0 2
+WIRE 733 730 0 3
+WIRE 737 1083
+WIRE 1083 738
+WIRE 735 741
+WIRE 736 740
+WIRE 742 744
+WIRE 744 740
+WIRE 745 742 0 1
+WIRE 745 742 0 2
+WIRE 745 742 0 3
+WIRE 749 1084
+WIRE 1084 750
+WIRE 747 753
+WIRE 748 752
+WIRE 754 756
+WIRE 756 752
+WIRE 757 754 0 1
+WIRE 757 754 0 2
+WIRE 757 754 0 3
+WIRE 761 1085
+WIRE 1085 762
+WIRE 759 765
+WIRE 760 764
+WIRE 766 768
+WIRE 768 764
+WIRE 769 766 0 1
+WIRE 769 766 0 2
+WIRE 769 766 0 3
+WIRE 773 1086
+WIRE 1086 774
+WIRE 771 777
+WIRE 772 776
+WIRE 778 780
+WIRE 780 776
+WIRE 781 778 0 1
+WIRE 781 778 0 2
+WIRE 781 778 0 3
+WIRE 785 1087
+WIRE 1087 786
+WIRE 783 789
+WIRE 784 788
+WIRE 790 792
+WIRE 792 788
+WIRE 793 790 0 1
+WIRE 793 790 0 2
+WIRE 793 790 0 3
+WIRE 837 1088
+WIRE 1088 838
+WIRE 835 841
+WIRE 836 840
+WIRE 842 844
+WIRE 844 840
+WIRE 845 842 0 1
+WIRE 845 842 0 2
+WIRE 845 842 0 3
+WIRE 849 1089
+WIRE 1089 850
+WIRE 847 853
+WIRE 848 852
+WIRE 854 856
+WIRE 856 852
+WIRE 857 854 0 1
+WIRE 857 854 0 2
+WIRE 857 854 0 3
+WIRE 862 1090
+WIRE 1090 863
+WIRE 860 866
+WIRE 861 865
+WIRE 867 869
+WIRE 869 865
+WIRE 870 867 0 1
+WIRE 870 867 0 2
+WIRE 870 867 0 3
+WIRE 874 1091
+WIRE 1091 875
+WIRE 872 878
+WIRE 873 877
+WIRE 879 881
+WIRE 881 877
+WIRE 882 879 0 1
+WIRE 882 879 0 2
+WIRE 882 879 0 3
+WIRE 886 1092
+WIRE 1092 887
+WIRE 884 890
+WIRE 885 889
+WIRE 891 893
+WIRE 893 889
+WIRE 894 891 0 1
+WIRE 894 891 0 2
+WIRE 894 891 0 3
+WIRE 898 1093
+WIRE 1093 899
+WIRE 896 902
+WIRE 897 901
+WIRE 903 905
+WIRE 905 901
+WIRE 906 903 0 1
+WIRE 906 903 0 2
+WIRE 906 903 0 3
+WIRE 910 1094
+WIRE 1094 911
+WIRE 908 914
+WIRE 909 913
+WIRE 915 917
+WIRE 917 913
+WIRE 918 915 0 1
+WIRE 918 915 0 2
+WIRE 918 915 0 3
+WIRE 922 1095
+WIRE 1095 923
+WIRE 920 926
+WIRE 921 925
+WIRE 927 929
+WIRE 929 925
+WIRE 930 927 0 1
+WIRE 930 927 0 2
+WIRE 930 927 0 3
+WIRE 974 1096
+WIRE 1096 975
+WIRE 972 978
+WIRE 973 977
+WIRE 979 981
+WIRE 981 977
+WIRE 982 979 0 1
+WIRE 982 979 0 2
+WIRE 982 979 0 3
+WIRE 986 1097
+WIRE 1097 987
+WIRE 984 990
+WIRE 985 989
+WIRE 991 993
+WIRE 993 989
+WIRE 994 991 0 1
+WIRE 994 991 0 2
+WIRE 994 991 0 3
+WIRE 999 1098
+WIRE 1098 1000
+WIRE 997 1003
+WIRE 998 1002
+WIRE 1004 1006
+WIRE 1006 1002
+WIRE 1007 1004 0 1
+WIRE 1007 1004 0 2
+WIRE 1007 1004 0 3
+WIRE 1011 1099
+WIRE 1099 1012
+WIRE 1009 1015
+WIRE 1010 1014
+WIRE 1016 1018
+WIRE 1018 1014
+WIRE 1019 1016 0 1
+WIRE 1019 1016 0 2
+WIRE 1019 1016 0 3
+WIRE 1023 1100
+WIRE 1100 1024
+WIRE 1021 1027
+WIRE 1022 1026
+WIRE 1028 1030
+WIRE 1030 1026
+WIRE 1031 1028 0 1
+WIRE 1031 1028 0 2
+WIRE 1031 1028 0 3
+WIRE 1035 1101
+WIRE 1101 1036
+WIRE 1033 1039
+WIRE 1034 1038
+WIRE 1040 1042
+WIRE 1042 1038
+WIRE 1043 1040 0 1
+WIRE 1043 1040 0 2
+WIRE 1043 1040 0 3
+WIRE 1047 1102
+WIRE 1102 1048
+WIRE 1045 1051
+WIRE 1046 1050
+WIRE 1052 1054
+WIRE 1054 1050
+WIRE 1055 1052 0 1
+WIRE 1055 1052 0 2
+WIRE 1055 1052 0 3
+WIRE 1059 1103
+WIRE 1103 1060
+WIRE 1057 1063
+WIRE 1058 1062
+WIRE 1064 1066
+WIRE 1066 1062
+WIRE 1067 1064 0 1
+WIRE 1067 1064 0 2
+WIRE 1067 1064 0 3

@@ -239,10 +239,10 @@ BLOCK 215 sum 5620 940 sum32 E
 P inputs=2
 BLOCK 216 lshift 5540 1040 lshift37 S
 P value=10
-BLOCK 217 sine -1780 1500 sine1 E
-P amplitude=134217727
-P period=12
-P phase=
+BLOCK 218 constant -1920 1500 constant4 E
+P value=1
+BLOCK 219 gain -1760 1500 gain12 E
+P value=-8388608
 WIRE 6 5 w=B
 WIRE 5 6 w=B
 WIRE 9 8 w=B
@@ -393,4 +393,5 @@ WIRE 207 215
 WIRE 213 216
 WIRE 216 215
 WIRE 215 208 w=48
-WIRE 217 126 w=28
+WIRE 219 126
+WIRE 218 219

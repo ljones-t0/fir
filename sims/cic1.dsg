@@ -1,4 +1,6 @@
 DSPSIM 1
+MACRO L64=1
+MACRO M64=64
 BLOCK 1 inport 480 620 inport1 E
 P index=1
 BLOCK 2 outport 2120 620 outport1 E
@@ -7,13 +9,13 @@ BLOCK 3 integrator 660 620 integrator1 E
 BLOCK 4 integrator 820 620 integrator2 E
 BLOCK 5 integrator 980 620 integrator3 E
 BLOCK 6 decimator 1300 620 decimator1 E
-P ratio=64
+P ratio=M64
 BLOCK 7 comb 1460 620 comb1 E
-P value=1
+P value=L64
 BLOCK 8 comb 1620 620 comb2 E
-P value=1
+P value=L64
 BLOCK 9 comb 1780 620 comb3 E
-P value=1
+P value=L64
 BLOCK 10 rshift 1940 620 rshift1 E
 P value=14
 BLOCK 11 rshift 1140 620 rshift2 E

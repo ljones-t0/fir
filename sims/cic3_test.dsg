@@ -1,0 +1,11 @@
+DSPSIM 1
+BLOCK 1 impulse 360 640 impulse1 E
+BLOCK 2 gain 520 640 gain1 E
+P value=8388607
+BLOCK 3 sub 700 640 cic3_1 E
+P src=/home/luca/fir/sims/cic3.dsg
+BLOCK 4 dataout 900 640 dataout1 E
+P file=out.csv
+WIRE 1 2
+WIRE 2 3
+WIRE 3 4

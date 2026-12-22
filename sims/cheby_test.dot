@@ -126,7 +126,8 @@ digraph {
 	constant3 [type="constant", value=0];
 	sum32 [type="sum"];
 	lshift37 [type="lshift", value=10];
-	sine1 [type="sine", amplitude=134217727, period=12];
+	constant4 [type="constant", value=1];
+	gain12 [type="gain", value=-8388608];
 	comb1 -> dataout2 [w=B];
 	comb1 -> rshift3 [w=B];
 	comb1 -> rshift6 [w=B];
@@ -141,6 +142,7 @@ digraph {
 	constant2 -> multiplier1 [w=27];
 	constant2 -> multiplier2 [w=27];
 	constant3 -> lshift37;
+	constant4 -> gain12;
 	decimator1 -> lshift5 [w=B];
 	decimator2 -> lshift1 [w=B];
 	decimator2 -> lshift12 [w=B];
@@ -175,6 +177,7 @@ digraph {
 	gain1 -> sum18 [w=B];
 	gain10 -> sum25 [w=B];
 	gain11 -> sum26 [w=B];
+	gain12 -> sum12;
 	gain13 -> sum31;
 	gain2 -> sum19 [w=B];
 	gain3 -> sum29 [w=B];
@@ -238,7 +241,6 @@ digraph {
 	rshift7 -> lshift2;
 	rshift7 -> multiplier4 [w=27];
 	rshift8 -> dataout3 [w=32];
-	sine1 -> sum12 [w=28];
 	sum1 -> decimator3 [w=B];
 	sum1 -> delay1 [w=B];
 	sum1 -> sum14 [w=B];

@@ -1,12 +1,12 @@
 DSPSIM 1
 MACRO M=1
 MACRO B=72
-MACRO R=64
+MACRO R=2
 MACRO L=1
-MACRO b0=0
-MACRO b1=4
-MACRO b2=8
-MACRO b3=12
+MACRO b0=35
+MACRO b1=29
+MACRO b2=23
+MACRO b3=17
 MACRO D=72
 MACRO C=72
 BLOCK 3 comb 1840 1560 comb1 N
@@ -25,19 +25,19 @@ BLOCK 12 delay -40 1420 delay3 W
 P delay=L
 BLOCK 13 decimator 120 1500 decimator1 E
 P ratio=R
-BLOCK 14 decimator 120 1120 decimator2 E
+BLOCK 14 decimator -340 1120 decimator2 E
 P ratio=R
-BLOCK 15 decimator 120 840 decimator3 E
+BLOCK 15 decimator -860 840 decimator3 E
 P ratio=R
-BLOCK 16 decimator 120 500 decimator4 E
+BLOCK 16 decimator -1380 500 decimator4 E
 P ratio=R
 BLOCK 18 comb 440 1500 comb2 E
 P value=M
 BLOCK 21 comb 640 1560 comb3 N
 P value=M
-BLOCK 23 gain -380 1120 gain2 E
+BLOCK 23 gain -60 1120 gain2 E
 P value=-7
-BLOCK 29 gain -860 840 gain5 E
+BLOCK 29 gain -60 840 gain5 E
 P value=14
 BLOCK 30 comb 880 1560 comb5 N
 P value=M
@@ -47,7 +47,7 @@ BLOCK 33 comb 1600 1560 comb6 N
 P value=M
 BLOCK 37 comb 1360 1560 comb7 N
 P value=M
-BLOCK 47 gain -1380 500 gain7 E
+BLOCK 47 gain -60 500 gain7 E
 P value=-7
 BLOCK 48 comb 1120 1560 comb8 N
 P value=M
@@ -98,7 +98,7 @@ P value=17
 BLOCK 109 sum 2640 1340 sum4 E
 P inputs=2
 BLOCK 110 rshift 2800 1340 rshift5 E
-P value=15
+P value=11
 BLOCK 114 sum 2260 1500 sum6 E
 P inputs=2
 BLOCK 115 lshift 2160 1380 lshift4 E
@@ -146,12 +146,6 @@ WIRE 30 64 w=C
 WIRE 79 71 w=D
 WIRE 75 71 w=D
 WIRE 71 37 w=C
-WIRE 23 14 w=D
-WIRE 8 23 w=D
-WIRE 5 29 w=D
-WIRE 29 15 w=D
-WIRE 47 16 w=D
-WIRE 16 95 w=D
 WIRE 21 62 w=C
 WIRE 18 60 w=C
 WIRE 93 61 w=D
@@ -184,9 +178,7 @@ WIRE 114 103 w=18
 WIRE 115 116
 WIRE 116 114
 WIRE 106 114
-WIRE 14 93 w=D
-WIRE 15 94 w=D
-WIRE 110 125 w=28
+WIRE 110 125 w=32
 WIRE 126 127 w=B
 WIRE 124 126 w=28
 WIRE 127 126 w=B
@@ -204,4 +196,12 @@ WIRE 8 132 w=B
 WIRE 13 134 w=B
 WIRE 134 18 w=C
 WIRE 126 128 w=B
-WIRE 126 47 w=B
+WIRE 8 14 w=D
+WIRE 14 23 w=D
+WIRE 23 93 w=D
+WIRE 5 15 w=D
+WIRE 15 29 w=D
+WIRE 29 94 w=D
+WIRE 126 16 w=D
+WIRE 16 47 w=D
+WIRE 47 95 w=D
