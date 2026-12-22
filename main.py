@@ -53,7 +53,31 @@ def main():
 
     h = h / h.sum()
     np.set_printoptions(suppress=True, threshold=np.inf, linewidth=np.inf)
-    print("h = ", ', '.join(np.format_float_positional(x) for x in h))
+    if not config.file:
+        print("h = ", ', '.join(np.format_float_positional(x) for x in h))
+
+    if config.decimation > 1:
+        gq = np.round(2**config.bits * g).astype(np.int64)
+        gq[len(gq)//2] += 2**config.bits - gq.sum()
+        q = np.convolve(gq, box)
+    else:
+        #q = quantize.quantize(h, config.quantizer_weights(f), f, config.bits)
+        q = np.round(2**config.bits * h).astype(np.int64)
+
+    true_bits = int(1 + np.ceil(np.log2(np.max(np.abs(q)))))
+    if config.file:
+        fname = f"taps_N{config.ntaps}_M{config.decimation}.txt"
+        with open(fname, "w") as fp:
+            for x in q:
+                fp.write(f"{true_bits}x\"{int(x) & ((1 << true_bits)-1):0{(true_bits+3)//4}X}\",\n")
+        print(f"wrote {len(q)} taps to {fname}")
+    else:
+        print("q = ", ", ".join(str(int(x)) for x in q))
+        print("q = ", ", ".join(f"0x{int(x) & ((1 << true_bits)-1):0{true_bits//4+1}x}" for x in q))
+    print(f"log2 sum q = {np.log2(q.sum())}")
+    print(f"log2 sum |q| = {np.log2(np.sum(np.abs(q)))}")
+    print(f"log2 max |q| = {np.log2(np.max(np.abs(q)))}")
+    print(f"bits = 1 + ceil(log2 max |q|) = {true_bits}")
 
     f = np.arange(0, 0.5, 1e-6)
     fir_f = fir.fir_tf(h=h, f=f)
@@ -65,18 +89,6 @@ def main():
     print(f"passband ripple: {dB(ripple):.3f} dB")
     print(f"stopband attenuation: {dB(atten):.1f} dB")
 
-    if config.decimation > 1:
-        gq = np.round(2**config.bits * g).astype(np.int64)
-        gq[len(gq)//2] += 2**config.bits - gq.sum()
-        q = np.convolve(gq, box)
-    else:
-        #q = quantize.quantize(h, config.quantizer_weights(f), f, config.bits)
-        q = np.round(2**config.bits * h).astype(np.int64)
-
-    print("q = ", ", ".join(str(int(x)) for x in q))
-    print(f"sum q = {q.sum()}")
-    print(f"log2 sum |q| = {np.log2(np.sum(np.abs(q)))}")
-    print(f"max |q| = {np.max(np.abs(q))}")
     fir_q = fir.fir_tf(h=q/q.sum(), f=f)
     fir_r = fir.fir_tf(h=np.clip(2**-17*np.round(h*2**17), -2**17, 2**17-1), f=f)
 
@@ -87,68 +99,69 @@ def main():
 
 
     ### PLOT ###
-    fig, (ax, axz) = plt.subplots(1, 2, figsize=(14, 5), width_ratios=[2, 1])
-    plt.sca(ax)
-    #plt.plot(f, dB(fir_f), label='FIR', color='C2', linestyle='-')
-    #plt.plot(f, dB(fir_r), label='FIR Rounded', color='C4', linestyle='-')
-    #plt.plot(f, dB(fir_q), label='FIR Quantized', color='C4', linestyle='-')
-    plt.plot(f, dB(H_f), label='H', color='C0', linestyle='-')
-    plt.plot(f, dB(H_a), label='H alias', color='C0', linestyle='--')
-    plt.plot(f, dB(H_f*fir_f), label='H * FIR', color='C1', linestyle='-')
-    plt.plot(f, dB(H_a*fir_f), label='H alias * FIR', color='C1', linestyle='--')
-    #plt.plot(f, dB(H_f*fir_r), label='H * rounded FIR', color='C3', linestyle='-')
-    #plt.plot(f, dB(H_a*fir_r), label='H alias * rounded FIR', color='C3', linestyle='--')
-    #plt.plot(f, dB(H_f*fir_q), label=f'H * {config.bits} bit FIR', color='C5', linestyle='-')
-    #plt.plot(f, dB(H_a*fir_q), label=f'H alias * {config.bits} bit FIR', color='C5', linestyle='--')
-    plt.axhline(config.attenuation, label=f'{config.attenuation}dB', color='gray', linestyle='--')
-    plt.axvline(config.f_stop, color='gray', linestyle='--')
-    plt.axvspan(0,                config.f_pass,    color='gray', alpha=0.1, linewidth=0)
-    plt.axvspan(config.f_trans_l, config.f_trans_r, color='gray', alpha=0.1, linewidth=0)
-    plt.axvspan(config.f_stop,    0.5,              color='gray', alpha=0.1, linewidth=0)
-    plt.ylim(-200, 20)
-    plt.xlim(0, 0.5)
-    ax.xaxis.set_major_locator(MultipleLocator(0.05))
-    plt.legend(loc='upper right')
-    plt.xlabel('Normalized Frequency (f/f_s)')
-    plt.ylabel('Magnitude (dB)')
-    plt.title(f'{config.ntaps}-tap FIR')
-    axz.axhline(0, color='gray')
-    p = f < config.f_pass
-    for l in ax.get_lines()[:-2]:  # skip the axhline
-        axz.plot(f[p], l.get_ydata()[p], color=l.get_color(), linestyle=l.get_linestyle())
-    pb = [dB(x[p]) for x in (fir_f, H_f, H_f*fir_f)]
-    axz.set_xlim(0, config.f_pass)
-    axz.set_ylim(min(map(np.min, pb)) - 0.1, max(map(np.max, pb)) + 0.1)
-    axz.set_title('passband')
-    plt.savefig('plot.png', dpi=100)
-    plt.close()
-
-    ### OUTPUT RATE PLOT ###
-    if config.decimation > 1:
-        M = config.decimation
-        d = f < 0.5/M
-        fd = f[d]*M  # reindex 0...0.5/M to 0...0.5
-        plt.figure(figsize=(10, 5))
-        plt.plot(fd, dB(H_f[d]), label='H', color='C0', linestyle='-')
-        plt.plot(fd, dB(H_a[d]), label='H alias', color='C0', linestyle='--')
-        plt.plot(fd, dB(H_f[d]*fir_f[d]), label='H * FIR', color='C1', linestyle='-')
-        plt.plot(fd, dB(H_a[d]*fir_f[d]), label='H alias * FIR', color='C1', linestyle='--')
-        #plt.plot(fd, dB(H_f[d]*fir_q[d]), label=f'H * {config.bits} bit FIR', color='C5', linestyle='-')
-        #plt.plot(fd, dB(H_a[d]*fir_q[d]), label=f'H alias * {config.bits} bit FIR', color='C5', linestyle='--')
+    if config.plot:
+        fig, (ax, axz) = plt.subplots(1, 2, figsize=(14, 5), width_ratios=[2, 1])
+        plt.sca(ax)
+        #plt.plot(f, dB(fir_f), label='FIR', color='C2', linestyle='-')
+        #plt.plot(f, dB(fir_r), label='FIR Rounded', color='C4', linestyle='-')
+        #plt.plot(f, dB(fir_q), label='FIR Quantized', color='C4', linestyle='-')
+        plt.plot(f, dB(H_f), label='H', color='C0', linestyle='-')
+        plt.plot(f, dB(H_a), label='H alias', color='C0', linestyle='--')
+        plt.plot(f, dB(H_f*fir_f), label='H * FIR', color='C1', linestyle='-')
+        plt.plot(f, dB(H_a*fir_f), label='H alias * FIR', color='C1', linestyle='--')
+        #plt.plot(f, dB(H_f*fir_r), label='H * rounded FIR', color='C3', linestyle='-')
+        #plt.plot(f, dB(H_a*fir_r), label='H alias * rounded FIR', color='C3', linestyle='--')
+        plt.plot(f, dB(H_f*fir_q), label=f'H * {true_bits:.0f} bit FIR', color='C5', linestyle='-')
+        plt.plot(f, dB(H_a*fir_q), label=f'H alias * {true_bits:.0f} bit FIR', color='C5', linestyle='--')
         plt.axhline(config.attenuation, label=f'{config.attenuation}dB', color='gray', linestyle='--')
-        plt.axvline(config.f_stop*M, color='gray', linestyle='--')
-        plt.axvspan(0,                  config.f_pass*M,    color='gray', alpha=0.1, linewidth=0)
-        plt.axvspan(config.f_trans_l*M, config.f_trans_r*M, color='gray', alpha=0.1, linewidth=0)
-        plt.axvspan(config.f_stop*M,    0.5,                color='gray', alpha=0.1, linewidth=0)
+        plt.axvline(config.f_stop, color='gray', linestyle='--')
+        plt.axvspan(0,                config.f_pass,    color='gray', alpha=0.1, linewidth=0)
+        plt.axvspan(config.f_trans_l, config.f_trans_r, color='gray', alpha=0.1, linewidth=0)
+        plt.axvspan(config.f_stop,    0.5,              color='gray', alpha=0.1, linewidth=0)
         plt.ylim(-200, 20)
         plt.xlim(0, 0.5)
-        plt.gca().xaxis.set_major_locator(MultipleLocator(0.05))
+        ax.xaxis.set_major_locator(MultipleLocator(0.05))
         plt.legend(loc='upper right')
         plt.xlabel('Normalized Frequency (f/f_s)')
         plt.ylabel('Magnitude (dB)')
         plt.title(f'{config.ntaps}-tap FIR')
-        plt.savefig('plot_dec.png', dpi=100)
+        axz.axhline(0, color='gray')
+        p = f < config.f_pass
+        for l in ax.get_lines()[:-2]:  # skip the axhline
+            axz.plot(f[p], l.get_ydata()[p], color=l.get_color(), linestyle=l.get_linestyle())
+        pb = [dB(x[p]) for x in (fir_f, H_f, H_f*fir_f)]
+        axz.set_xlim(0, config.f_pass)
+        axz.set_ylim(min(map(np.min, pb)) - 0.1, max(map(np.max, pb)) + 0.1)
+        axz.set_title('passband')
+        plt.savefig('plot.png', dpi=100)
         plt.close()
+
+        ### OUTPUT RATE PLOT ###
+        if config.decimation > 1:
+            M = config.decimation
+            d = f < 0.5/M
+            fd = f[d]*M  # reindex 0...0.5/M to 0...0.5
+            plt.figure(figsize=(10, 5))
+            plt.plot(fd, dB(H_f[d]), label='H', color='C0', linestyle='-')
+            plt.plot(fd, dB(H_a[d]), label='H alias', color='C0', linestyle='--')
+            plt.plot(fd, dB(H_f[d]*fir_f[d]), label='H * FIR', color='C1', linestyle='-')
+            plt.plot(fd, dB(H_a[d]*fir_f[d]), label='H alias * FIR', color='C1', linestyle='--')
+            #plt.plot(fd, dB(H_f[d]*fir_q[d]), label=f'H * {config.bits} bit FIR', color='C5', linestyle='-')
+            #plt.plot(fd, dB(H_a[d]*fir_q[d]), label=f'H alias * {config.bits} bit FIR', color='C5', linestyle='--')
+            plt.axhline(config.attenuation, label=f'{config.attenuation}dB', color='gray', linestyle='--')
+            plt.axvline(config.f_stop*M, color='gray', linestyle='--')
+            plt.axvspan(0,                  config.f_pass*M,    color='gray', alpha=0.1, linewidth=0)
+            plt.axvspan(config.f_trans_l*M, config.f_trans_r*M, color='gray', alpha=0.1, linewidth=0)
+            plt.axvspan(config.f_stop*M,    0.5,                color='gray', alpha=0.1, linewidth=0)
+            plt.ylim(-200, 20)
+            plt.xlim(0, 0.5)
+            plt.gca().xaxis.set_major_locator(MultipleLocator(0.05))
+            plt.legend(loc='upper right')
+            plt.xlabel('Normalized Frequency (f/f_s)')
+            plt.ylabel('Magnitude (dB)')
+            plt.title(f'{config.ntaps}-tap FIR')
+            plt.savefig('plot_dec.png', dpi=100)
+            plt.close()
 
 if __name__ == "__main__":
     main()

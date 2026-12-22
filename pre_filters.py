@@ -24,6 +24,12 @@ def chebyshev(x, n):
 def chebyshev_cic(f, M, N, gamma):
     return chebyshev(gamma*cic(f,M), N) / chebyshev(gamma, N)
 
+def my_poly(x):
+    return x**3*(1 - 128*x**2 + 4096*x**4) / (1-128+4096)
+
+def my_other_poly(x):
+    return x**4*(1 - 256*x**2) / (1-128)
+
 def none(f):
     return 1
 

@@ -30,12 +30,12 @@ import fir
 DF = 5e-5            # constraint grid spacing
 MARGIN_DB = 0.05     # design this much below config.attenuation so the limits hold between grid points
 RIPPLE_DB = 0.1      # max passband ripple over [0, f_pass] (None: no limit, just maximise F H at f_pass)
-ALIAS = False        # enforce |F(f) H(1-f)| <= delta on the alias zone [config.f_trans_l, config.f_trans_r]
+ALIAS = True        # enforce |F(f) H(1-f)| <= delta on the alias zone [config.f_trans_l, config.f_trans_r]
 MONOTONE = True      # enforce monotone decrease + no zeros on [0, f_stop]
 FLOOR_DB = -150      # minimum |F H| on [0, f_stop] (keeps the first zero off the band edge)
 MU = 1.0             # strict decrease past config.f_trans_l: (F H)' <= -MU (F H), so it holds between grid points
 SLOPE = 1e-6         # and (F H)' <= -SLOPE everywhere, so solver round-off can't produce tiny rises
-LOG_CONCAVE = False   # dB response has a monotone (never increasing) slope wherever it is above LC_DB: no shelves
+LOG_CONCAVE = True   # dB response has a monotone (never increasing) slope wherever it is above LC_DB: no shelves
 LC_DB = -135         # ... (enforced from 3 dB lower so the edge is covered) below this level only plain monotonicity applies (shape is irrelevant there, and the
                      #     solver's 1e-10 tolerance can't resolve the curvature of a ~-200 dB response)
 LC_FLOOR_DB = -200   # FLOOR_DB used with LOG_CONCAVE: the transition is steep by f=0.18, and a slope that only
